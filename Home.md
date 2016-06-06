@@ -15,6 +15,7 @@
   * [Thesaurus](Thesaurus)
     * [Administration](ThesaurusAdministration)
     * [Configuration](ThesaurusConfiguration)
+
 ## Releases
   * [ElasticSuite 2.0.0](ElasticSuite2-dot0-0)
 
