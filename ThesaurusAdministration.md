@@ -52,3 +52,5 @@ Given the 2 precedent examples, someone searching for "women sport pants" on the
 - woman running pants (based on the women/woman synonym and the expansion on "sport")
 
 The generated "extended queries" will be weighted according to the [Thesaurus configuration](ThesaurusConfiguration)
+
+NB : Technically speaking, it will only generate **one** query to the engine, with a boolean structure.
