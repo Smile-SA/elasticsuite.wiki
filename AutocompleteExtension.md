@@ -18,13 +18,13 @@ This can be done by adding an item to the Magento\Search\Model\Autocomplete argu
     </type>
 ```
 
-This item should implement Magento\Search\Model\Autocomplete\DataProviderInterface .
+This item should implement the ```Magento\Search\Model\Autocomplete\DataProviderInterface``` interface.
 
 ## Adding an autocomplete renderer
 
 You can use the Smile ElasticSuite framework to add your custom renderer.
 
-This can be done by adding an item to the Smile\ElasticsuiteCore\Block\Search\Form\Autocomplete rendererList arguments via DI, like this :
+This can be done by adding an item to the ```Smile\ElasticsuiteCore\Block\Search\Form\Autocomplete``` ```rendererList``` argument via DI, like this :
 
 ```xml
     <type name="Smile\ElasticsuiteCore\Block\Search\Form\Autocomplete">
