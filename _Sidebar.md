@@ -4,5 +4,12 @@
     * [Magento 2 Module Install](ModuleInstall)
   * [Fulltext Search Engine](FulltextSearchEngine)
   * [Faceting configuration](Faceting configuration)
+  * [Virtual Categories](VirtualCategories)
+  * [Merchandising Tab](Merchandising)
+  * [Autocomplete](Autocomplete)
+    * [Configuration](AutocompleteConfiguration)
+    * [Extension](AutocompleteExtension)
+  * [Thesaurus configuration](Thesaurus configuration)
 * Releases
   * [ElasticSuite 2.0.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.0.0)
+  * [ElasticSuite 2.1.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.1.0)
