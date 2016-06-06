@@ -12,13 +12,13 @@ In order to get a properly set up ElasticSearch server you should read the follo
 ## Install ElasticSuite through composer :
 
 ```bash
-composer require smile-sa/elasticsuite
+composer require smile/elasticsuite
 ```
 
 ## Enable the module  and run ElasticSuite setup:
 
 ```bash
-bin/magento module:enable Smile_ElasticSuiteCore Smile_ElasticSuiteCatalog Smile_ElasticSuiteSwatches Smile_ElasticSuiteThesaurus
+bin/magento module:enable Smile_ElasticSuiteCore Smile_ElasticSuiteCatalog Smile_ElasticSuiteSwatches Smile_ElasticSuiteCatalogRule Smile_ElasticSuiteVirtualCategory Smile_ElasticSuiteThesaurus Smile_ElasticSuiteTracker
 bin/magento setup:upgrade
 ```
 
