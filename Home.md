@@ -17,5 +17,6 @@
     * [Configuration](ThesaurusConfiguration)
 
 ## Releases
-  * [ElasticSuite 2.0.0](ElasticSuite2-dot0-0)
+  * [ElasticSuite 2.0.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.0.0)
+  * [ElasticSuite 2.1.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.1.0)
 
