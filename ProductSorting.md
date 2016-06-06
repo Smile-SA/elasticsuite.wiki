@@ -16,4 +16,11 @@ Please note that each product displayed in the preview features an **Automatic s
 - **Automatic Sort** : This is the default value. Product will be sort by the standard Magento system.
 - **Manual Sort** : By putting a product in this mode, it will be automatically pushed to the top of the list. Then, products that are in **Manual sort** mode can be re-sorted among them, by drag-and-dropping them in the desired order. This is a replacement of the Magento's "position" column in the "Category products" tab.
 
+## Demo
+
+You can see a short example on the gif below :
+
+- Setting some products to **Manual Sort**
+- And then ordering them.
+
 ![Categories drag and drop](static/categories-dnd.gif)
