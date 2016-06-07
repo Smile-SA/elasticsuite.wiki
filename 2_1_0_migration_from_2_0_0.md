@@ -17,7 +17,7 @@ It is an exceptional decision which concerns only version 2.1.0 of the module wh
 
 ## Migration to ElasticSuite 2.1.0 How to ?
 
-### Module install
+### Adjust your composer setup
 
 First of all you will need adjust you composer installation by removing the old package using the old package vendor name :
 
