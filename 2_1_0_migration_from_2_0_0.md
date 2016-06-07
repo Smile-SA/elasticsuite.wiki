@@ -73,5 +73,5 @@ As a result you will need to fix your own code to reflect those changes :
 
 * The module names have been updated, so all references to `Smile_ElasticSuite*` would need a replacement by ``Smile_Elasticsuite*`
 
-* Be careful since the module name can appears into your themes as a folder name. The case of the folder have to be updated too.
+* Be careful since the module name can appears into your themes as a folder name (eg: `theme-mysupertheme/Smile_ElasticSuiteCatalog`). The case of these folders have to be updated too.
 
