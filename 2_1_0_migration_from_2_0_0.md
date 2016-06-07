@@ -15,10 +15,51 @@ Renaming everything was an uneasy decision to be made since it does break backwa
 
 It is an exceptional decision which concerns only version 2.1.0 of the module which is still young. Future updates will be as simple as just running composer update.
 
-## Migration to ElasticSuite 2.1. How to ?
+## Migration to ElasticSuite 2.1.0 How to ?
 
 ### Module install
 
+First of all you will need adjust you composer installation by removing the old package using the old package vendor name :
+
+```
+composer remove "smile-sa/elasticsuite" --no-update
+```
+
+Then append the new ElasticSuite version : 
+
+```
+composer require "smile/elasticsuite" "2.1.0" --no-update
+````
+
+Then you can run the composer install and clean all local caches and DI :
+
+```
+composer update
+bin/magento cache:clean
+bin/magento cache:flush
+rm -rf var/di var/generation
+```
+
 ### Database fix
 
+Before running the Magento database update script, you will need to clean the database to remove all previously installed ElasticSuite modules. It is required since we changed the case of the module name.
+
+As our setup script is reentrant you can safely just drop the ElasticSuite modules setup rows from the `setup_module` without care about data eventual data loss :
+
+```
+DELETE FROM setup_module WHERE module LIKE 'Smile_ElasticSuite%'
+```
+
+In the end you will have to run the Magento upgrade script, reindex and deploy static content everything through :
+
+```
+bin/magento setup:upgrade
+bin/magento indexer:reindex
+bin/magento setup:static-content:deploy
+bin/magento cache:clean
+bin/magento cache:flush
+rm -rf var/di var/generation
+```
+
 ### Code fix 
+
