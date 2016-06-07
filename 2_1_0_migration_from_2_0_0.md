@@ -63,3 +63,15 @@ rm -rf var/di var/generation
 
 ### Code fix 
 
+As explained above, both modules names and PHP namespaces have been updated.
+
+As a result you will need to fix your own code to reflect those changes :
+
+* All references to our classes have to be update. You will need to replace all reference to `Smile\ElasticSuite*` by reference to `Smile\Elasticsuite*`
+
+* Do not forget to update references into you DI config where variations can appears such as `Smile\\ElasticSuite`
+
+* The module names have been updated, so all references to `Smile_ElasticSuite*` would need a replacement by ``Smile_Elasticsuite*`
+
+* Be careful since the module name can appears into your themes as a folder name. The case of the folder have to be updated too.
+
