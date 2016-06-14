@@ -9,7 +9,7 @@ During the development process we realize that few things need to be fixed to ma
 * Second, and always regarding Magento strict policy, PHP namespaces and module name have to follow a strict policy. As a result our modules and PHP namespaces have to be renamed (notice the subtile case variation) :  
 
   * `Smile_ElasticSuite*` to `Smile_Elasticsuite*` for the modules names
-  * `\Smile\ElasticSuite*\` to \Smile\Elasticuite*\` for the PHP namespaces.
+  * `\Smile\ElasticSuite*\` to \Smile\Elasticsuite*\` for the PHP namespaces.
 
 Renaming everything was an uneasy decision to be made since it does break backward compatibility when updating to version 2.1.0. But as the module is still in its early stages we consider it was the best decision to be taken since the number of errors raised by static testing made the module quite uncomfortable to work with.
 
