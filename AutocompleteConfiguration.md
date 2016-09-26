@@ -16,3 +16,4 @@ Parameter                             | Default value  | Description
 --------------------------------------|----------------|------------
 Max size (Popular term autocomplete)  |              3 | Maximum number of popular search terms to display in autocomplete results.
 Max size (Product autocomplete)       |              5 | Maximum number of products to display in autocomplete results.
+Max size (Categories autocomplete)    |              3 | Maximum number of categories to display in autocomplete results.
