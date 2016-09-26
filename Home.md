@@ -9,6 +9,8 @@
   * [Merchandising in categories](Merchandising)
     * [Virtual Categories](VirtualCategories)
     * [Custom Products Positionning](ProductSorting)
+  * [Catalog Search Additional Features](CatalogSearchAdditional)
+      * [One-Result Redirect](OneResultRedirect)
   * [Autocomplete](Autocomplete)
     * [Configuration](AutocompleteConfiguration)
     * [Extension](AutocompleteExtension)
