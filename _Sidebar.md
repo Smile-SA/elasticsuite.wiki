@@ -3,7 +3,7 @@
     * [ElasticSearch server configuration](ServerConfig)
     * [Magento 2 Module Install](ModuleInstall)
   * [Fulltext Search Engine](FulltextSearchEngine)
-  * [Faceting configuration](Faceting configuration)
+  * [Attributes configuration](Attribute configuration)
   * [Merchandising in categories](Merchandising)
     * [Virtual Categories](VirtualCategories)
     * [Custom Products Positionning](ProductSorting)
