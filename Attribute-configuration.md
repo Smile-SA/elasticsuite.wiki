@@ -1,4 +1,4 @@
-# Attribute configuration
+# Attributes configuration
 
 ### Search Configuration
 
@@ -13,7 +13,7 @@ Parameter                                | Default value  | Description
 Use in Search                            |             No | If the attribute is used for product search. Eg : Setting it to "Yes" for the "Color" attribute allows to obtain result when searching on "blue hoodie" or "red jacket".
 Search Weight                            |              1 | The weight of this attribute in search.
 Used in spellcheck                       |             No | When set to "Yes", the engine will compute spellchecking (see [Spellchecking](https://github.com/Smile-SA/elasticsuite/wiki/FulltextSearchEngine#fuzziness-configuration)) on this attribute values.
-Used in autocomplete                     |             No | When set to "Yes", the engine will search only on this attributes values when building autocomplete results. <br/> **This feature is not implemented yet and will be soon.**.
+Used in autocomplete                     |             No | When set to "Yes", the engine will search only on this attributes values when building autocomplete results. <br/> **This feature is not implemented yet and will be soon.**
 Display in autocomplete                  |             No | When set to "Yes", values of this attributes will be shown in autocomplete results. <br/> **This feature is not implemented yet and will be soon.**
 Visible in Advanced Search               |             No | Actually has no effect since the advanced search is not implemented yet.
 Use in Layered Navigation                |             No | Set this to "Filterable (with results)" to display this attribute as a search filter (facet) on the Catalog Navigation pages.
