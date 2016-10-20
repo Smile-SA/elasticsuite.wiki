@@ -21,7 +21,7 @@ composer require smile/elasticsuite
 bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile_ElasticsuiteSwatches Smile_ElasticsuiteCatalogRule Smile_ElasticsuiteVirtualCategory Smile_ElasticsuiteThesaurus Smile_ElasticsuiteTracker
 bin/magento setup:upgrade
 ```
-⚠️ If your ElasticSearch instance is not on "localhost:9200", follow the [guide](https://github.com/Smile-SA/elasticsuite/wiki/ModuleInstall#optional-installing-the-module-when-using-a-custom-elasticsearch-server-location) below.
+⚠️ If your ElasticSearch instance is not on "localhost:9200", follow the [guide](https://github.com/Smile-SA/elasticsuite/wiki/ModuleInstall#optional--installing-the-module-when-using-a-custom-elasticsearch-server-location) below.
 
 ## Configure ElasticSearch server :
 
