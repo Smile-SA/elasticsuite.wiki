@@ -21,7 +21,7 @@ composer require smile/elasticsuite
 bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile_ElasticsuiteSwatches Smile_ElasticsuiteCatalogRule Smile_ElasticsuiteVirtualCategory Smile_ElasticsuiteThesaurus Smile_ElasticsuiteTracker
 bin/magento setup:upgrade
 ```
-⚠️ If your ElasticSearch instance is not on "localhost:9200", follow the [guide](https://github.com/Smile-SA/elasticsuite/wiki/ModuleInstall#optional--installing-the-module-when-using-a-custom-elasticsearch-server-location) below.
+:warning:  If your ElasticSearch instance is not on "localhost:9200", follow the [guide](#optional--installing-the-module-when-using-a-custom-elasticsearch-server-location) below.
 
 ## Configure ElasticSearch server :
 
@@ -72,7 +72,7 @@ Once the reindex is done, you are all set and can view your frontend catalog and
 
 ### Optional : Installing the module when using a custom ElasticSearch server location.
 
-⚠️ If your ElasticSearch instance is on ``localhost:9200`` you do not need to follow this step.
+:warning:  If your ElasticSearch instance is on ``localhost:9200`` you do not need to follow this step.
 
 Your ElasticSearch server may be on a different host than ``localhost:9200``. This typically occurs on a production environment where the ElasticSearch instance should be on a dedicated instance.
 
