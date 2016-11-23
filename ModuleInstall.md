@@ -66,6 +66,8 @@ Once you have completed the 2 previous points, you can process a full reindexing
 
 ```bash
 bin/magento index:reindex catalogsearch_fulltext
+bin/magento index:reindex elasticsuite_categories_fulltext
+bin/magento index:reindex elasticsuite_thesaurus
 ```
 
 Once the reindex is done, you are all set and can view your frontend catalog and search pages being rendered via Smile Elastic Suite !
