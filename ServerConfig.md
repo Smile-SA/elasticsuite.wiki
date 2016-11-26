@@ -1,5 +1,7 @@
 # ElasticSearch server configuration
 
+⚠️ ElasticSearch 5.x bu ElasticSuite is not supported yet. We are working on it but in order to maintains Enterprise Edition compatibility we need to works with Magento on this one.
+
 ## Installing Prerequisites.
 
 First, you will need a Java Runtime Environment (JRE) because Elasticsearch is written in the Java programming language.
