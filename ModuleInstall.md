@@ -93,3 +93,15 @@ To ensure the module will properly find your instance when installing, you may h
     </default>
 </config>
 ```
+**Warning :** if you want to be sure that configuration will be loaded in the right order and the new configuration will apply, your custom module should depends `Smile_ElasticsuiteCore` :
+
+```
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="MyProject_ElasticSuite" setup_version="1.0.0">
+        <sequence>
+            <module name="Smile_ElasticsuiteCore"/>
+        </sequence>
+    </module>
+</config>
+```
