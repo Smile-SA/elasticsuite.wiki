@@ -14,8 +14,8 @@ Use in Search                            |             No | If the attribute is 
 Search Weight                            |              1 | The weight of this attribute in search.
 Used in spellcheck                       |             No | When set to "Yes", the engine will compute spellchecking (see [Spellchecking](https://github.com/Smile-SA/elasticsuite/wiki/FulltextSearchEngine#fuzziness-configuration)) on this attribute values.
 Used in autocomplete                     |             No | When set to "Yes", the engine will search only on this attributes values when building autocomplete results. <br/> **This feature is not implemented yet and will be soon.**
-Display in autocomplete                  |             No | When set to "Yes", values of this attributes will be shown in autocomplete results. <br/> **This feature is not implemented yet and will be soon.**
-Visible in Advanced Search               |             No | Actually has no effect since the advanced search is not implemented yet.
+Display in autocomplete                  |             No | When set to "Yes", values of this attributes will be shown in autocomplete results.
+Visible in Advanced Search               |             No | If this attribute can be used on the Advanced Search page.
 Use in Layered Navigation                |             No | Set this to "Filterable (with results)" to display this attribute as a search filter (facet) on the Catalog Navigation pages.
 Use in Search Results Layered Navigation |             No | Set this to "Yes" to display this attribute as a search filter (facet) on the Search Result pages.
 
