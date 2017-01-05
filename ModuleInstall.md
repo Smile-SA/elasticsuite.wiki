@@ -20,7 +20,7 @@ composer require smile/elasticsuite
 ## Enable the module  and run ElasticSuite setup:
 
 ```bash
-bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile_ElasticsuiteSwatches Smile_ElasticsuiteCatalogRule Smile_ElasticsuiteVirtualCategory Smile_ElasticsuiteThesaurus Smile_ElasticsuiteTracker
+bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile_ElasticsuiteSwatches Smile_ElasticsuiteCatalogRule Smile_ElasticsuiteVirtualCategory Smile_ElasticsuiteThesaurus Smile_ElasticsuiteCatalogOptimizer Smile_ElasticsuiteTracker
 bin/magento setup:upgrade
 ```
 :warning:  If your ElasticSearch instance is not on "localhost:9200", follow this [guide](ModuleInstall#optional--installing-the-module-when-using-a-custom-elasticsearch-server-location).
