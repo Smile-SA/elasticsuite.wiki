@@ -1,6 +1,7 @@
-# Merchandising in categories
+# Merchandising
 
-In this chapter you will find how to use the new **Merchandising** tab in categories edition.
+In this chapter you will find how to use all of our **Merchandising** tools.
 
 * [Virtual Categories](VirtualCategories)
-* [Drag and droppable product sorting](ProductSorting)
+* [Drag and droppable product sorting in categories](ProductSorting)
+* [Search Optimizers](SearchOptimizers)
