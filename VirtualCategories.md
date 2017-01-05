@@ -32,4 +32,4 @@ In this case, ElasticSuite tries to use the store which is configured as **Defau
  - products may be de-activated on this store view, or even not associated to the website holding this store view.
  - and so on...
 
-If you are using a multi-store setup, you must ensure to choose first the store you want to preview on the Store Switcher block. Then you will be able to preview the products of the virtual category correctly.
+If you are using a multi-store setup, **you must ensure to choose first the store you want to preview on the Store Switcher block**. Then you will be able to preview the products of the virtual category correctly.
