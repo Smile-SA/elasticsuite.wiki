@@ -28,8 +28,6 @@ Request Type                 |              1 | The request to apply the optimiz
 
 ### Configuration fieldset (for "Constant" optimizer)
 
-<br/>
-
 ![Configuration Fieldset](static/searchoptimizers_configuration.png)
 <br/>
 
@@ -40,7 +38,6 @@ Boost value (%)              |           none | The boost value to apply to prod
 
 ### Apply to products fieldset
 
-<br/>
 
 ![Apply to products](static/searchoptimizers_rule.png)
 <br/>
