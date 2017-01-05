@@ -24,6 +24,8 @@ Active From                  |              1 | Start date of the optimizer. Use
 Active To                    |              1 | End date of the optimizer.
 Request Type                 |              1 | The request to apply the optimizer : <br/> - Category Product View : the catalog navigation. <br/> - Catalog Product Search : the catalog search results. <br/> - Advanced Product Search : the advanced search results.
 
+
+_Note : An optimizer can only be assigned to one store view. We plan to add a **Duplicate** button in future versions._
 <br/><br/>
 
 ### Configuration fieldset (for "Constant" optimizer)
