@@ -24,19 +24,26 @@ Active From                  |              1 | Start date of the optimizer. Use
 Active To                    |              1 | End date of the optimizer.
 Request Type                 |              1 | The request to apply the optimizer : <br/> - Category Product View : the catalog navigation. <br/> - Catalog Product Search : the catalog search results. <br/> - Advanced Product Search : the advanced search results.
 
+<br/><br/>
+
 ### Configuration fieldset (for "Constant" optimizer)
 
+<br/>
+
 ![Configuration Fieldset](static/searchoptimizers_configuration.png)
+<br/>
 
 Parameter                    | Default value  | Description
 -----------------------------|----------------|------------
 Boost value (%)              |           none | The boost value to apply to products matched by this optimizer. Must be between -99 and 10 000.
 
 
-### Apply to products
+### Apply to products fieldset
 
+<br/>
 
 ![Apply to products](static/searchoptimizers_rule.png)
+<br/>
 
 This fieldset figures a rule editor where you are able to chose any combination of conditions you want to match.
 
@@ -47,6 +54,7 @@ Eg :
 - "Only in stock products" to display immediately salable products on top of your product list
 - and so on ...
 
+<br/>
 
 ## Updating an Optimizer
 
