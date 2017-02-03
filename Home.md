@@ -18,8 +18,12 @@
     * [Virtual Categories](VirtualCategories)
     * [Custom Products Positionning in Categories](ProductSorting)
     * [Search Optimizers](SearchOptimizers)
+  * [Misc](Misc)
+    * [Uninstalling the module](ModuleUninstall)
+
 
 ## Releases
+  * [ElasticSuite 2.3.1](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.1)
   * [ElasticSuite 2.3.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.0)
   * [ElasticSuite 2.2.6](https://github.com/Smile-SA/elasticsuite/releases/tag/2.2.6)
   * [ElasticSuite 2.2.5](https://github.com/Smile-SA/elasticsuite/releases/tag/2.2.5)
