@@ -4,7 +4,7 @@
     * [Magento 2 Module Install](ModuleInstall)
   * [Fulltext Search Engine](FulltextSearchEngine)
     * [Basic Configuration](FulltextSearchEngineBasicConfiguration)
-    * [Attributes configuration](Attribute configuration)
+    * [Attributes configuration](Attribute-configuration)
     * [Thesaurus](Thesaurus)
       * [Administration](ThesaurusAdministration)
       * [Configuration](ThesaurusConfiguration)
