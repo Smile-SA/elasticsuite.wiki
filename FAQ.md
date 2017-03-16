@@ -18,6 +18,45 @@ This can be due to several causes :
 
 - a third party module may cause troubles by overriding the Catalog Product Collection. Please try to deactivate any third party module to find which one is causing trouble. You should look for refrences to ```\Magento\Catalog\Model\ResourceModel\Product\Collection``` or ```Magento\CatalogSearch\Model\ResourceModel\Fulltext\Collection``` in the di.xml files to see who is replacing this one.
 
+- a third party module is using unclean piece of code involving the Catalog Layer. This has been proven to be the case with Infortis Ultimo theme.
+
+The layer should not be used to call directly the `prepareProductCollection` method with a side-way created Product Collection.
+
+**Wrong Usage** :
+
+```
+$collection = $category->getProductCollection();
+....
+
+$this->_categoryLayerFactory
+        ->create()
+        ->prepareProductCollection($collection);
+```
+
+Which should be **corrected** to :
+
+```
+$collection = $this->_categoryLayerFactory
+    ->create()
+    ->setCurrentCategory($category)
+    ->getProductCollection(); // The getProductCollection method calls the prepareProductCollection() internally
+```
+
+Another **wrong** example :
+
+```
+// $collectionFactory is a Magento\Catalog\Model\ResourceModel\Product\CollectionFactory
+
+$collection = $layer->prepareProductCollection($collectionFactory->create())
+```
+
+A **correct** example of call could also be :
+
+```
+// $collectionFactory must be a Magento\CatalogSearch\Model\ResourceModel\Fulltext\CollectionFactory
+
+$collection = $layer->prepareProductCollection($collectionFactory->create())
+```
 
 ## I have problems with the pagination / sorting
 
