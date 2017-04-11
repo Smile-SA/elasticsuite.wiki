@@ -1,0 +1,94 @@
+# Installing ElasticSuite on Magento Enterprise Cloud Edition
+
+If you are using Magento Enterprise Cloud Edition, you may wonder how you'll be able to use ElasticSuite on such an environment.
+
+We already dug into this specific installation process and can tell you this is working perfectly.
+
+Here are the steps to follow in order to get a running instance of ElasticSuite.
+
+## Configure ElasticSearch service and the required plugins
+
+First step is to enable Elasticsearch service on the cloud instance.
+
+To do this, you have to edit the **services.yaml** file of your project according to this sample :
+
+
+```
+# The services of the project.
+#
+# Each service listed will be deployed to power your project.
+
+mysql:
+    type: mysql:10.0
+    disk: 2048
+
+redis:
+    type: redis:3.0
+
+elasticsearch:
+    type: elasticsearch:2.4
+    disk: 1024
+    configuration:
+        plugins:
+            - analysis-icu
+            - analysis-phonetic
+
+
+```
+
+The "disk" parameter may vary according the size of your index. 1024 (1Go) is just a "basic" value and could be increased according to your total number of products.
+
+
+## Declare the Elasticsearch service
+
+The next step is to edit the **.magento.app.yaml** file and to declare the Elasticsearch services into the **relationships** node :
+
+```
+relationships:
+    database: "mysql:mysql"
+    redis: "redis:redis"
+    elasticsearch: "elasticsearch:elasticsearch"
+```
+
+*Only the elasticsearch line is relevant*
+
+
+## Ensure proper configuration for ElasticSuite host
+
+Since the ElasticSearch server is basically named **elasticsearch.internal** on MECE, you will have to create a **new module** to embed the configuration.
+
+This module will only contain two files :
+
+**etc/module.xml :**
+
+```
+<?xml version="1.0" ?>
+<config
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="MyVendorName_ElasticSuite" setup_version="0.0.1">
+        <sequence>
+            <module name="Smile_ElasticsuiteCore"/>
+        </sequence>
+    </module>
+</config>
+```
+
+**etc/config.xml :**
+```
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <smile_elasticsuite_core_base_settings>
+            <es_client>
+                <servers>elasticsearch.internal:9200</servers>
+            </es_client>
+        </smile_elasticsuite_core_base_settings>
+    </default>
+</config>
+```
+
+## Deliver your environment
+
+If you did all the step before in a dedicated branch, the environment for this branch should work properly once it has been delivered and deployed into the Cloud.
+
+Once you will have done all this, you should be all set.
