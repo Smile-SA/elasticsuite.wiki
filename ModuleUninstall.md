@@ -17,6 +17,14 @@ DROP TABLE smile_elasticsuite_thesaurus_reference_terms;
 DROP TABLE smile_elasticsuite_thesaurus_store;
 DROP TABLE smile_elasticsuite_thesaurus;
 DROP TABLE smile_virtualcategory_catalog_category_product_position;
+
+ALTER TABLE catalog_eav_attribute DROP COLUMN is_displayed_in_autocomplete;
+ALTER TABLE catalog_eav_attribute DROP COLUMN is_used_in_spellcheck;
+ALTER TABLE catalog_eav_attribute DROP COLUMN facet_min_coverage_rate;
+ALTER TABLE catalog_eav_attribute DROP COLUMN facet_max_size;
+ALTER TABLE catalog_eav_attribute DROP COLUMN facet_sort_order;
+ALTER TABLE catalog_eav_attribute DROP COLUMN display_pattern;
+ALTER TABLE catalog_eav_attribute DROP COLUMN display_precision;
 ```
 
 Please note that you may have to adapt the table names to fit your custom table prefix if needed.
