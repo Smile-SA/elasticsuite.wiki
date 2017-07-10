@@ -24,19 +24,21 @@ This item should implement the ```Magento\Search\Model\Autocomplete\DataProvider
 
 You can use the Smile ElasticSuite framework to add your custom renderer.
 
-This can be done by adding an item to the ```Smile\ElasticsuiteCore\Block\Search\Form\Autocomplete``` ```rendererList``` argument via DI, like this :
+This can be done by adding an item to the ```Smile\ElasticsuiteCore\Block\Search\Form\Autocomplete``` ```rendererList``` argument via layout, like this :
 
 ```xml
-    <type name="Smile\ElasticsuiteCore\Block\Search\Form\Autocomplete">
-        <arguments>
-            <argument name="rendererList" xsi:type="array">
-                <item name="product" xsi:type="array">
-                    <item name="title" xsi:type="string">Products</item>
-                    <item name="template" xsi:type="string">Smile_ElasticsuiteCatalog/autocomplete/product</item>
-                </item>
-            </argument>
-        </arguments>
-    </type>
+        <referenceContainer name="header-wrapper">
+            <block class="Smile\ElasticsuiteCore\Block\Search\Form\Autocomplete" name="top.search" as="topSearch" template="Smile_ElasticsuiteCore::search/form.mini.phtml">
+                <arguments>
+                    <argument name="rendererList" xsi:type="array">
+                        <item name="term" xsi:type="array">
+                            <item name="title" xsi:type="string" translate="true">Search terms</item>
+                            <item name="template" xsi:type="string">Smile_ElasticsuiteCore/autocomplete/term</item>
+                        </item>
+                    </argument>
+                </arguments>
+            </block>
+        </referenceContainer>
 ```
 
 The item can have 2 parameters :
