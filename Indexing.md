@@ -214,6 +214,30 @@ Each DataSource is basically a simple Model implementing ```Smile\ElasticsuiteCo
 - `$storeId`   is the Store Id being reindexed.
 - `$indexData` is the "current" data being indexed. Since it can has gone through other datasources before, you may have various amount of data on it. But what is important is that the key of the array is the ```idFieldName``` defined in `elasticsuite_indices.xml`. Eg in the product datasources, we often do `$productIds   = array_keys($indexData);` and then retrieve products data and add it to `$indexData`.
 
+Let's see an example with the **Stock Datasource** which uses a resource model to load stock data, and then push it to the `$indexData` :
+
+```php
+
+    /**
+     * Add inventory data to the index data.
+     * {@inheritdoc}
+     */
+    public function addData($storeId, array $indexData)
+    {
+        $inventoryData = $this->resourceModel->loadInventoryData($storeId, array_keys($indexData));
+
+        foreach ($inventoryData as $inventoryDataRow) {
+            $productId = (int) $inventoryDataRow['product_id'];
+            $indexData[$productId]['stock'] = [
+                'is_in_stock' => (bool) $inventoryDataRow['stock_status'],
+                'qty'         => (int) $inventoryDataRow['qty'],
+            ];
+        }
+
+        return $indexData;
+    }
+```
+
 ### Fields
 
 Once the data sources are done, you are now able to define how the data you have just added should be indexed into Elasticsearch.
