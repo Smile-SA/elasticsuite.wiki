@@ -23,7 +23,21 @@
     * [Uninstalling the module](ModuleUninstall)
   * [FAQ](FAQ)
 
+## Developer's Guide
+  * [Indexing Content](Indexing)
+  * [Querying Content](Querying)
+  * [Extending the module](Extending)
+
 ## Releases
+  * [ElasticSuite 2.4.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.0)
+  * [ElasticSuite 2.3.10](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.10)
+  * [ElasticSuite 2.3.9](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.9)
+  * [ElasticSuite 2.3.8](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.8)
+  * [ElasticSuite 2.3.7](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.7)
+  * [ElasticSuite 2.3.6](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.6)
+  * [ElasticSuite 2.3.5](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.5)
+  * [ElasticSuite 2.3.4](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.4)
+  * [ElasticSuite 2.3.3](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.3)
   * [ElasticSuite 2.3.2](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.2)
   * [ElasticSuite 2.3.1](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.1)
   * [ElasticSuite 2.3.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.0)
