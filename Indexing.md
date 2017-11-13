@@ -4,9 +4,24 @@ In this chapter you will learn how Elasticsuite is proceeding to index content i
 
 This guide will not cover Elasticsearch basics, such as "what is an index ?" or "what is a field ?". It is prerequisite that you already know the main concepts of Elasticsearch before exploring this guide.
 
+# Table of contents
+
+* [Indices](#indices)
+    * [Index Declaration](#index-declaration)
+    * [Indexer Model](#indexer-model)
+* [Mapping](#mappings)
+    * [Data Sources](#data-sources)
+    * [Fields](#fields)
+        * [Configuration file](#fields-defined-directly-in-configuration-file)
+        * [Fields properties](#defining-fields-property-via-configuration)
+        * [Complex field types](#complex-field-types)
+        * [Dynamic fields provider](#dynamic-fields-provider)
+        * [Custom analysis/filtering](#custom-analysis--filtering-of-fields)
+* [Going Further / Practicals](#going-further--practicals)
+
 ## Indices
 
-### Main concepts
+### Index declaration
 
 Elasticsuite will create an index in Elasticsearch **for each entity type and store view**.
 
@@ -41,7 +56,9 @@ Let's see how it is declared for the products index :
     ...
 ```
 
-Then the indexer is declared via the Magento's ```indexer.xml``` like this is done for the category indexing :
+### Indexer Model
+
+The indexer is declared via the Magento's ```indexer.xml``` like this is done for the category indexing :
 
 *Product indexer is not shown since it is already declared in Magento and only modified by Elasticsuite*
 
