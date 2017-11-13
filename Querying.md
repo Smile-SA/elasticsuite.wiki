@@ -10,6 +10,19 @@ This guide will cover the following part :
 - How to send query to the engine
 - How to exploit the results
 
+# Table of contents
+
+* [Search Requests](#search-requests)
+* [Building Search Requests](#building-search-requests)
+    * [Fulltext Search Query](#fulltext-search-query)
+    * [Sort Orders](#sort-orders)
+    * [Filters](#filters)
+    * [Query Filters](#query-filters)
+    * [Facets](#facets)
+* [Extending Query and Aggregation Factory](#extending-the-query-and-aggregation-factory)
+* [Querying the Engine](#querying-the-engine)
+* [Going further / Practicals](#going-further--practicals)
+
 ## Search Requests
 
 Elasticsuite follows Magento2's architecture of defining Search Containers (or Search Requests). However, for Elasticsuite, since we changed a little the logic, the Search Requests are defined on a `elasticsuite_search_request.xml` file.
