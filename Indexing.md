@@ -2,7 +2,7 @@
 
 In this chapter you will learn how Elasticsuite is proceeding to index content into Elasticsearch.
 
-This guide will not cover Elasticsearch basics, such as "what is an index ?" or "what is a field ?". It is prerequisite that you already knows the main concepts of Elasticsearch before exploring this guide.
+This guide will not cover Elasticsearch basics, such as "what is an index ?" or "what is a field ?". It is prerequisite that you already know the main concepts of Elasticsearch before exploring this guide.
 
 ## Indices
 
@@ -12,20 +12,20 @@ Elasticsuite will create an index in Elasticsearch **for each entity type and st
 
 For now, indexed entity types are **Products**, **Categories**, and **Synonyms**.
 
-The indices are named from :
+The indices' names are based on :
    - the alias defined in configuration (see [Indices Settings in Module install](ModuleInstall))
-   - the entity type indexed
    - the store code
+   - the indexed entity type
    - an horodated pattern
 
-Lets say we have a Magento Store with 2 store views (with 'en' and 'fr' as store code), the following indices will be created :
+Lets say we have a Magento Store with 2 store views (with 'en' and 'fr' as store code), and the alias set to _magento2_, the following indices will be created :
 
-   - magento2_en_catalog_category_20171110_113448 (alias magento2_en_catalog_category)
-   - magento2_en_catalog_product_20171110_113610 (alias magento2_en_catalog_product)
-   - magento2_en_thesaurus_20171110_113449 (alias magento2_en_thesaurus)
-   - magento2_fr_catalog_category_20171110_113448 (alias magento2_fr_catalog_category)
-   - magento2_fr_catalog_product_20171110_113610 (alias magento2_fr_catalog_product)
-   - magento2_fr_thesaurus_20171110_113449 (alias magento2_fr_thesaurus)
+   - magento2_en_catalog_category_20171110_113448
+   - magento2_en_catalog_product_20171110_113610
+   - magento2_en_thesaurus_20171110_113449
+   - magento2_fr_catalog_category_20171110_113448
+   - magento2_fr_catalog_product_20171110_113610
+   - magento2_fr_thesaurus_20171110_113449
 
 These indices configuration is driven by the ```elasticsuite_indices.xml``` file. You can declare a new ```elasticsuite_indices.xml``` file in your module if you plan to index other entities.
 
@@ -52,7 +52,7 @@ Then the indexer is declared via the Magento's ```indexer.xml``` like this is do
     </indexer>
 ```
 
-Finally, you indexing model must use the proper **Indexer Handler** (which shall extend ```\Smile\ElasticsuiteCore\Indexer\GenericIndexerHandler```) and have the proper index name and type defined. This can be done via DI.
+Finally, your indexing model must use the proper **Indexer Handler** (which shall extend ```\Smile\ElasticsuiteCore\Indexer\GenericIndexerHandler```) and have the proper index name and type defined. This can be done via DI.
 
 Eg for the categories :
 
@@ -174,13 +174,13 @@ class Fulltext implements \Magento\Framework\Indexer\ActionInterface, \Magento\F
 
 You see that the main part is about the `$this->fullAction->rebuildStoreIndex($storeId, $ids)`.
 
-This model is just retrieving entities to index. It can has some custom logic, for products it only takes the products which are visible.
+This model is just retrieving entities to index. It can have some custom logic, for products it only takes the products which are visible.
 
 Once you have this, you are done with your index definition and your indexer model.
 
 But for now, you are only iterating over main table of your entities and are missing the most part of your data.
 
-Lets see now how you will add content into your Elasticsearch index.
+Let's see now how you will add content into your Elasticsearch index.
 
 ## Mappings
 
@@ -212,7 +212,7 @@ This is also really easy for anybody to add a custom data source by defining it 
 Each DataSource is basically a simple Model implementing ```Smile\ElasticsuiteCore\Api\Index\DatasourceInterface``` which has only one method : ```addData($storeId, array $indexData)```
 
 - `$storeId`   is the Store Id being reindexed.
-- `$indexData` is the "current" data being indexed. Since it can has gone through other datasources before, you may have various amount of data on it. But what is important is that the key of the array is the ```idFieldName``` defined in `elasticsuite_indices.xml`. Eg in the product datasources, we often do `$productIds   = array_keys($indexData);` and then retrieve products data and add it to `$indexData`.
+- `$indexData` is the "current" data being indexed. Since it can have gone through other datasources before, you may have various amount of data on it. But what is important is that the key of the array is the ```idFieldName``` defined in `elasticsuite_indices.xml`. Eg in the product datasources, we often do `$productIds   = array_keys($indexData);` and then retrieve products data and add it to `$indexData`.
 
 Let's see an example with the **Stock Datasource** which uses a resource model to load stock data, and then push it to the `$indexData` :
 
@@ -237,6 +237,12 @@ Let's see an example with the **Stock Datasource** which uses a resource model t
         return $indexData;
     }
 ```
+
+For now, you should already see some examples of potential additional data sources which are easy to implement :
+
+- fetch product ratings from the database.
+- add data coming from external services via an API if needed.
+- and so on...
 
 ### Fields
 
