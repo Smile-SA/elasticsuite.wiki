@@ -24,13 +24,9 @@ composer require smile/elasticsuite
 
 ## Enable the module and run ElasticSuite setup:
 
-We recommend you to configure the module using env.php file.
+### Magento is not installed yet :
 
-### Using env.php file :
-
-#### Magento is not installed yet :
-
-#### Magento is already installed :
+### Magento is already installed :
 
 If your Magento instance is already installed, you have to enable the ElasticSuite modules using :
 ```
