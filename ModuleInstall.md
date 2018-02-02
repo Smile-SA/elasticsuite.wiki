@@ -1,10 +1,14 @@
 # Magento 2 Module Install
 
-⚠️ This documentation is suitable for **ElasticSuite >= 2.5.0.** If using an older version please refer to [this documentation](ModuleInstallOld).
+* ⚠️ This documentation is suitable for **ElasticSuite >= 2.5.0.** If using an older version please refer to [this documentation](ModuleInstallOld).
+
+* ⚠️ ElasticSearch supported version :
+    * ElasticSearch 6.x support is not yet supported.
+    * ElasticSearch 2.x support is deprecated and will be removed in ElasticSuite 2.6.0.
 
 ## Requirements
 
-* ElasticSearch 5.x or higher with :
+* ElasticSearch 5.x with :
   * Enabled scripting
   * ICU and Phonetic plugin installed
 
