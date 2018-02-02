@@ -9,7 +9,7 @@
 
 **⚠️ ElasticSearch 5.x is not supported yet**. We are working on it but in order to maintains Enterprise Edition compatibility we need to works with Magento on this one.
 
-In order to get a properly set up ElasticSearch server you should read the following page of the wiki [[ElasticSearch server configuration|ServerConfig]]
+In order to get a properly set up ElasticSearch server you should read the following page of the wiki [[ElasticSearch server configuration|ServerConfig-2.x]]
 
 ## Install ElasticSuite through composer :
 
