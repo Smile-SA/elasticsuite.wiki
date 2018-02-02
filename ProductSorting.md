@@ -71,6 +71,8 @@ You can edit a previously created optimizer and modify or remove some elements (
 
 You can remove a previously created optimizer from the grid or by clicking the **Delete** button on the optimizer edit page.
 
+<br/>
+<br/>
 
 ## Manual Product Sorting in Categories
 
@@ -98,6 +100,9 @@ You can see a short example on the gif below :
 - And then ordering them.
 
 ![Categories drag and drop](static/categories-dnd.gif)
+
+<br/>
+<br/>
 
 ## Manual Product Sorting in Search Results
 

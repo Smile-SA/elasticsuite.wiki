@@ -17,7 +17,7 @@
     * [Virtual Categories](VirtualCategories)
     * [Customizing products sorting](ProductSorting)
       * [Search Optimizers](ProductSorting#using-the-search-optimizers)
-      * [Manual Sort in Category](ProductSorting#manual-product-sorting-in-category)
+      * [Manual Sort in Category](ProductSorting#manual-product-sorting-in-categories)
       * [Search Sort for Search Results](ProductSorting#manual-product-sorting-in-search-results)
   * [Misc](Misc)
     * [Uninstalling the module](ModuleUninstall)
