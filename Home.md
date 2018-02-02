@@ -18,7 +18,7 @@
   * [Merchandising](Merchandising)
     * [Virtual Categories](VirtualCategories)
     * [Customizing products sorting](ProductSorting)
-      * [Search Optimizers](ProductSorting)
+      * [Search Optimizers](ProductSorting#using-the-search-optimizers)
       * [Manual Sort in Category](ProductSorting#manual-product-sorting-in-category)
       * [Search Sort for Search Results](ProductSorting#manual-product-sorting-in-search-results)
   * [Misc](Misc)
