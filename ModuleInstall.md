@@ -30,10 +30,33 @@ We recommend you to configure the module using env.php file.
 
 #### Magento is already installed :
 
+If your Magento instance is already installed, you have to enable the ElasticSuite modules using :
+```
+bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile_ElasticsuiteSwatches Smile_ElasticsuiteCatalogRule Smile_ElasticsuiteVirtualCategory Smile_ElasticsuiteThesaurus Smile_ElasticsuiteCatalogOptimizer Smile_ElasticsuiteTracker
+```
+Then configure the ElasticSearch server to point to your ElasticSearch cluster (optional if using default server location, http://localhost:9200) and reimport the config :
+
+```
+bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/servers node-1:9200,node-2:9200
+bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/enable_https_mode 0
+bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/enable_http_auth 0
+bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/http_auth_user ""
+bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/http_auth_pwd ""
+bin/magento app:config:import
+```
+Following configuration are available :
+
+Config path | Description
+------------|----------------
+smile/smile_elasticsuite_core_base_settings/servers | This a comma-separated list of servers in the [host]:[port] format
+smile/smile_elasticsuite_core_base_settings/enable_https_mode | Enable this parameter if you want to access to your Elasticsearch server through https.
+smile/smile_elasticsuite_core_base_settings/enable_http_auth | Enable this one if your Elasticsearch server uses basic HTTP authentication
+smile/smile_elasticsuite_core_base_settings/http_auth_user | If you are using HTTP authentication, set your user auth
+smile/smile_elasticsuite_core_base_settings/http_auth_pwd | If you are using HTTP authentication, set your user password
+
 #### Magento is not installed yet :
 
 ### Using Magento backend :
-
 
 
 ## Enable the module  and run ElasticSuite setup:
