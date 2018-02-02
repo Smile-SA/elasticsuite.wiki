@@ -28,6 +28,8 @@ We recommend you to configure the module using env.php file.
 
 ### Using env.php file :
 
+#### Magento is not installed yet :
+
 #### Magento is already installed :
 
 If your Magento instance is already installed, you have to enable the ElasticSuite modules using :
@@ -54,17 +56,11 @@ smile/smile_elasticsuite_core_base_settings/enable_http_auth | Enable this one i
 smile/smile_elasticsuite_core_base_settings/http_auth_user | If you are using HTTP authentication, set your user auth
 smile/smile_elasticsuite_core_base_settings/http_auth_pwd | If you are using HTTP authentication, set your user password
 
-#### Magento is not installed yet :
-
-### Using Magento backend :
-
-
-## Enable the module  and run ElasticSuite setup:
-
-```bash
-bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile_ElasticsuiteSwatches Smile_ElasticsuiteCatalogRule Smile_ElasticsuiteVirtualCategory Smile_ElasticsuiteThesaurus Smile_ElasticsuiteCatalogOptimizer Smile_ElasticsuiteTracker
-bin/magento setup:upgrade
+Then upgrade your Magento setup using :
 ```
+bin/magento setup:upgrade 
+```
+
 ## Configure ElasticSearch server :
 
 You can configure your ElasticSearch server via *Stores > Configuration > Smile Elastic Suite > Base Settings*
@@ -106,7 +102,7 @@ Search Engine              |          Smile ElasticSuite | The default Search En
 
 ## Process first indexing :
 
-Once you have completed the 2 previous points, you can process a full reindexing of the **catalogsearch_fulltext** index.
+Once you have completed all previous points, you can process a full reindexing of the **catalogsearch_fulltext** index.
 
 ```bash
 bin/magento index:reindex catalogsearch_fulltext
