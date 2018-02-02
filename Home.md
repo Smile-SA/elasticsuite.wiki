@@ -52,6 +52,9 @@
 
 ## Releases
   * [ElasticSuite 2.4.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.0)
+  * [ElasticSuite 2.4.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.0)
+  * [ElasticSuite 2.4.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.0)
+  * [ElasticSuite 2.4.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.0)
   * [ElasticSuite 2.3.10](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.10)
   * [ElasticSuite 2.3.9](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.9)
   * [ElasticSuite 2.3.8](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.8)
