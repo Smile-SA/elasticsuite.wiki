@@ -18,7 +18,6 @@
   * [Merchandising](Merchandising)
     * [Virtual Categories](VirtualCategories)
     * [Custom Products Positioning in Categories](ProductSorting)
-    * [Layered Navigation Configuration in Categories](LayeredNavigationCategoriesConfiguration)
     * [Search Optimizers](SearchOptimizers)
     * [Search Terms Merchandising](SearchTermsMerchandising)
   * [Misc](Misc)
