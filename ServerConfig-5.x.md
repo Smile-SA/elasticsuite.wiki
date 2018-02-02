@@ -1,6 +1,7 @@
-# ElasticSearch 2.x server configuration
+# ElasticSearch 5.x server configuration
 
-⚠️ ElasticSearch 5.x by ElasticSuite is not supported yet. We are working on it but in order to maintains Enterprise Edition compatibility we need to works with Magento on this one.
+⚠️ ElasticSearch 5.x is supported by ElasticSuite >= 2.5.0. 
+   If you are using an older version, please install ElasticSearch 2.x ([ElasticSearch 2.x server configuration](ServerConfig-2.x))
 
 ## Installing Prerequisites.
 
@@ -26,7 +27,7 @@ sudo dnf install java-1.8.0-openjdk
 
 ## Installing ElasticSearch.
 
-You can install ElasticSearch via their official [repositories](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/setup-repositories.html#setup-repositories).
+You can install ElasticSearch via their official [repositories](https://www.elastic.co/guide/en/elasticsearch/reference/5.x/install-elasticsearch.html).
 
 ElasticSearch is available for YUM/DNF and APT based distros.
 
@@ -37,13 +38,14 @@ If you are on an APT based distro (Ubuntu, Debian, etc...), follow these instruc
 Download and install the Public Signing Key:
 
 ```bash
-wget -qO - https://packages.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
 ```
 
 Save the repository definition :
 
 ```bash
-echo "deb http://packages.elastic.co/elasticsearch/2.x/debian stable main" | sudo tee -a /etc/apt/sources.list.d/elasticsearch-2.x.list
+sudo apt-get install apt-transport-https
+echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 ```
 
 Run apt-get update and the repository is ready for use. You can then install ElasticSearch with:
@@ -57,31 +59,33 @@ sudo apt-get update && sudo apt-get install elasticsearch
 Download and install the public signing key:
 
 ```bash
-rpm --import https://packages.elastic.co/GPG-KEY-elasticsearch
+rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch
 ```
 
 Add the following in your `/etc/yum.repos.d/` directory
 in a file with a `.repo` suffix, for example `elasticsearch.repo`
 
 ```text
-[elasticsearch-2.x]
-name=Elasticsearch repository for 2.x packages
-baseurl=https://packages.elastic.co/elasticsearch/2.x/centos
+[elasticsearch-5.x]
+name=Elasticsearch repository for 5.x packages
+baseurl=https://artifacts.elastic.co/packages/5.x/yum
 gpgcheck=1
-gpgkey=https://packages.elastic.co/GPG-KEY-elasticsearch
+gpgkey=https://artifacts.elastic.co/GPG-KEY-elasticsearch
 enabled=1
+autorefresh=1
+type=rpm-md
 ```
 
 And your repository is ready for use. You can install it with:
 
 ```bash
-yum install elasticsearch
+sudo yum install elasticsearch 
 ```
 
 Or, for newer versions of Fedora and Redhat:
 
 ```bash
-dnf install elasticsearch
+sudo dnf install elasticsearch 
 ```
 
 Now you can try to start the ElasticSearch instance (depending on your distro, the install script may have not started it) :
@@ -99,15 +103,16 @@ curl localhost:9200
 This should produce something like the following output :
 
 ```json
-{
-  "name" : "DJ",
-  "cluster_name" : "elasticsearch",
+
+  "name" : "GqiI8dz",
+  "cluster_name" : "docker-cluster",
+  "cluster_uuid" : "uosgC6uvQWeipo3c9sNEEg",
   "version" : {
-    "number" : "2.2.0",
-    "build_hash" : "8ff36d139e16f8720f2947ef62c8167a888992fe",
-    "build_timestamp" : "2016-01-27T13:32:39Z",
+    "number" : "5.6.0",
+    "build_hash" : "781a835",
+    "build_date" : "2017-09-07T03:09:58.087Z",
     "build_snapshot" : false,
-    "lucene_version" : "5.4.1"
+    "lucene_version" : "6.6.0"
   },
   "tagline" : "You Know, for Search"
 }
@@ -145,38 +150,26 @@ curl "localhost:9200/_nodes/settings?pretty=true"
 ...
 ```
 
-Goto **"Home"** directory.
-
+Goto **"Home"** directory :
 
 ```bash
 cd /usr/share/elasticsearch
 ```
 
-Install Required Plugins
+Install plugins :
 
 ```bash
-bin/plugin install analysis-phonetic
-bin/plugin install analysis-icu
+bin/elasticsearch-plugin install analysis-phonetic
+bin/elasticsearch-plugin install analysis-icu
 ```
 
-## Configure ElasticSearch.
-
-Locate your ElasticSearch configuration file. It is the **elasticsearch.yml** file located in the *conf* directory listed by the [previous command](#configuration_details_command).
-
-In our example it is : `/etc/elasticsearch/elasticsearch.yml`.
-
-Let's edit this file and add the following line to it :
-
-```vim
-script.inline: on
-script.indexed: on
-```
-
-You can now start (or restart) your ElasticSearch instance, you are all done !
+Restart ElasticSearch node in order to apply change :
 
 ```bash
 sudo service elasticsearch restart
 ```
+
+**Note :** If you are using an ElasticSearch cluster with several nodes you have to install the plugins on each nodes.
 
 ## Use ElasticSearch as a service.
 
