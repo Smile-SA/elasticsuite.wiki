@@ -30,10 +30,10 @@ You can configure ElasticSuite during Magento initial setup by using the followi
 
 Param | Description | Example value
 ------------|----------------|---
---es-hosts | This a comma-separated list of servers in the [host]:[port] format | es-node1:9200,es-node2:9200
---es-enable-ssl | Use this flag if you want to access to your Elasticsearch server through https. | N/A
---es-user | The user you want to use to connect ES (can be empty) | username
---es-pass | The password you want to use to connect ES (can be empty) | password
+`--es-hosts` | This a comma-separated list of servers in the [host]:[port] format | es-node1:9200,es-node2:9200
+`--es-enable-ssl` | Use this flag if you want to access to your Elasticsearch server through https. | N/A
+`--es-user` | The user you want to use to connect ES (can be empty) | username
+`--es-pass` | The password you want to use to connect ES (can be empty) | password
 
 Example :
 ```bin/magento setup:install <your params> --es-hosts="elasticsearch:9200" --es-user="username" --es-pass="changeme"```
