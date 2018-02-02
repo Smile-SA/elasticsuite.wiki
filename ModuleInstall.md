@@ -1,5 +1,6 @@
 # Magento 2 Module Install
-* ⚠️ This documentation is suitable for **ElasticSuite >= 2.5.0.** If using an older version please refer to [this documentation](ModuleInstallOld).
+
+⚠️ This documentation is suitable for **ElasticSuite >= 2.5.0.** If using an older version please refer to [this documentation](ModuleInstallOld).
 
 ## Requirements
 
@@ -21,14 +22,26 @@ In order to get a properly set up ElasticSearch server you should read the follo
 composer require smile/elasticsuite
 ```
 
+## Enable the module and run ElasticSuite setup:
+
+We recommend you to configure the module using env.php file.
+
+### Using env.php file :
+
+#### Magento is already installed :
+
+#### Magento is not installed yet :
+
+### Using Magento backend :
+
+
+
 ## Enable the module  and run ElasticSuite setup:
 
 ```bash
 bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile_ElasticsuiteSwatches Smile_ElasticsuiteCatalogRule Smile_ElasticsuiteVirtualCategory Smile_ElasticsuiteThesaurus Smile_ElasticsuiteCatalogOptimizer Smile_ElasticsuiteTracker
 bin/magento setup:upgrade
 ```
-:warning:  If your ElasticSearch instance is not on "localhost:9200", follow this [guide](ModuleInstall#optional--installing-the-module-when-using-a-custom-elasticsearch-server-location).
-
 ## Configure ElasticSearch server :
 
 You can configure your ElasticSearch server via *Stores > Configuration > Smile Elastic Suite > Base Settings*
@@ -62,13 +75,11 @@ Number of replicas per index |                       0 | The number of replicas 
 
 You can configure Magento to use Smile ElasticSuite as search engine via *Stores > Configuration > Catalog > Catalog Search*
 
-![ES as Search Engine](static/catalogsearch-config.png)
-
 Parameter                  | Default value  | Description
 ---------------------------|----------------|------------
 Minimal Query Length       |              1 | The minimal search query length to be processed by the engine.
 Maximum Query Length       |            128 | The maximum search query length to be processed by the engine.
-Search Engine              |          MySQL | The default Search Engine used by Magento. **Set it to Smile ElasticSuite to use it as Search Engine.**
+Search Engine              |          Smile ElasticSuite | The default Search Engine used by Magento.
 
 ## Process first indexing :
 
@@ -81,35 +92,3 @@ bin/magento index:reindex elasticsuite_thesaurus
 ```
 
 Once the reindex is done, you are all set and can view your frontend catalog and search pages being rendered via Smile Elastic Suite !
-
-### Optional : Installing the module when using a custom ElasticSearch server location.
-
-:warning:  If your ElasticSearch instance is on ``localhost:9200`` you do not need to follow this step.
-
-Your ElasticSearch server may be on a different host than ``localhost:9200``. This typically occurs on a production environment where the ElasticSearch instance should be on a dedicated server.
-
-To ensure the module will properly find your instance when installing, you may have a to add a `MyProject_ElasticSuite` module in your own project (into `app/code`) with the following content into the `etc/config.xml` file :
-
-```xml
-<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
-    <default>
-        <smile_elasticsuite_core_base_settings>
-            <es_client>
-                <servers>my_server:9200</servers>
-            </es_client>
-        </smile_elasticsuite_core_base_settings>
-    </default>
-</config>
-```
-**Warning :** if you want to be sure that configuration will be loaded in the right order and the new configuration will apply, your custom module should depends `Smile_ElasticsuiteCore` :
-
-```
-<?xml version="1.0"?>
-<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
-    <module name="MyProject_ElasticSuite" setup_version="1.0.0">
-        <sequence>
-            <module name="Smile_ElasticsuiteCore"/>
-        </sequence>
-    </module>
-</config>
-```
