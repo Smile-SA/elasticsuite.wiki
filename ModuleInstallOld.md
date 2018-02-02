@@ -1,13 +1,22 @@
 # Magento 2 Module Install
+* **⚠️ Deprecated documentation :** 
+    * This documentation is suitable if you install old version of ElasticSuite. If you are using ElasticSuite >= 2.5.0, please refer to the [new documentation page](ModuleConfig)
+ * **⚠️ ElasticSearch 5.x is not on older version of ElasticSuite**. Please upgrade to ElasticSuite 2.5.0 if you want to use ElasticSearch 5.x
 
 ## Requirements
 
 * ElasticSearch 2.1 or higher with :
   * Enabled scripting
   * ICU and Phonetic plugin installed
-* Magento 2.0.2 or higher
+* Depending the version of ElasticSuite :
 
-**⚠️ ElasticSearch 5.x is not supported yet**. We are working on it but in order to maintains Enterprise Edition compatibility we need to works with Magento on this one.
+ElasticSuite Version | Magento required version
+---|--
+ElasticSuite **2.0.x**|Magento 2.0.x
+ElasticSuite **2.1.x**|Magento 2.0.x
+ElasticSuite **2.2.x**|Magento 2.1.x
+ElasticSuite **2.3.x**|Magento 2.1.x
+ElasticSuite **2.4.x**|Magento 2.2.x
 
 In order to get a properly set up ElasticSearch server you should read the following page of the wiki [[ElasticSearch server configuration|ServerConfig-2.x]]
 
