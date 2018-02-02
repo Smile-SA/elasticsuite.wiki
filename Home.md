@@ -19,6 +19,7 @@
     * [Virtual Categories](VirtualCategories)
     * [Custom Products Positionning in Categories](ProductSorting)
     * [Search Optimizers](SearchOptimizers)
+    * [Search Terms Merchandising](SearchTermsMerchandising)
   * [Misc](Misc)
     * [Uninstalling the module](ModuleUninstall)
   * [FAQ](FAQ)
