@@ -28,6 +28,8 @@ You will then be able to reorganize pinned items via **drag-and-drop** to perfec
 
 When you unpin an item, it will take back its original position.
 
+![Pin / Upin filter](static/pin-move-filter.gif)
+
 ### Manage filter display
 
 The other point here is that you will be able to configure how the filter will be displayed for this category.
