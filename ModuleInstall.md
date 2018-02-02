@@ -36,6 +36,7 @@ Param | Description | Example value
 `--es-pass` | The password you want to use to connect ES (can be empty) | password
 
 Example :
+
 ```bin/magento setup:install <your params> --es-hosts="elasticsearch:9200" --es-user="username" --es-pass="changeme"```
 
 ### Magento is already installed :
@@ -86,6 +87,10 @@ Basic HTTP authentication user     |          empty | If you are using HTTP auth
 Basic HTTP authentication password |          empty | If you are using HTTP authentication, set your user password in this field.
 Enable debug mode                  |             No | When this parameter is set to "Yes", the module produces logs through the Magento logging system.
 Server connection timeout          |             1  | In seconds, the default timeout used when querying the server.
+
+**Note :**
+Some field may be disabled if you have used the recommended install methods listed bellows.
+This prevent user to change the client configuration related to their environment by mistake.
 
 ### Indices Settings
 
