@@ -122,7 +122,7 @@ This should produce something like the following output :
 
 You have now to install some plugins that are required by Smile Elastic Suite.
 
-Plugins can be installed with the `bin/plugin` tool of Elastic Search.
+Plugins can be installed with the `bin/elasticsearch-plugin` tool of Elastic Search.
 
 You have to go to your Elastic Search installation directory.
 
