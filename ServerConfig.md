@@ -1,6 +1,6 @@
-# ElasticSearch server configuration
+# ElasticSearch 2.x server configuration
 
-⚠️ ElasticSearch 5.x bu ElasticSuite is not supported yet. We are working on it but in order to maintains Enterprise Edition compatibility we need to works with Magento on this one.
+⚠️ ElasticSearch 5.x by ElasticSuite is not supported yet. We are working on it but in order to maintains Enterprise Edition compatibility we need to works with Magento on this one.
 
 ## Installing Prerequisites.
 
