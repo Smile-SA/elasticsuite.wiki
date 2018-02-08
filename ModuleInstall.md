@@ -52,11 +52,11 @@ bin/magento module:enable Smile_ElasticsuiteCore Smile_ElasticsuiteCatalog Smile
 Then configure the ElasticSearch server to point to your ElasticSearch cluster (optional if using default server location, http://localhost:9200) and reimport the config :
 
 ```
-bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/servers node-1:9200,node-2:9200
-bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/enable_https_mode 0
-bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/enable_http_auth 0
-bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/http_auth_user ""
-bin/magento config:set -l smile/smile_elasticsuite_core_base_settings/http_auth_pwd ""
+bin/magento config:set -l smile_elasticsuite_core_base_settings/es_client/servers node-1:9200,node-2:9200
+bin/magento config:set -l smile_elasticsuite_core_base_settings/es_client/enable_https_mode 0
+bin/magento config:set -l smile_elasticsuite_core_base_settings/es_client/enable_http_auth 0
+bin/magento config:set -l smile_elasticsuite_core_base_settings/es_client/http_auth_user ""
+bin/magento config:set -l smile_elasticsuite_core_base_settings/es_client/http_auth_pwd ""
 bin/magento app:config:import
 ```
 Following configuration are available :
