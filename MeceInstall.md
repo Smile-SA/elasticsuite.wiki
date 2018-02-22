@@ -55,7 +55,19 @@ relationships:
 
 ## Ensure proper configuration for ElasticSuite host
 
-Since the ElasticSearch server is basically named **elasticsearch.internal** on MECE, you will have to create a **new module** to embed the configuration.
+### By using an environment variable.
+
+Since the ElasticSearch server is basically named **elasticsearch.internal** on MECE, you will have to handle this specific configuration.
+
+You can achieve this by specifying the following environment variable **to all environment** by using [Project variables](http://devdocs.magento.com/guides/v2.0/cloud/project/project-webint-basic.html#project-conf-env-var): 
+
+`CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__ES_HOSTS=elasticsearch.internal`
+
+### Deprecated solution : by using a module embedding the configuration. 
+
+**If you did choose to use an environment variable, you can ignore this step.**
+
+You can create a **new module** to embed the configuration.
 
 This module will only contain two files :
 
@@ -97,7 +109,11 @@ Hopefully, this can be easily achieved either :
 
 - in the [module configuration](https://github.com/Smile-SA/elasticsuite/wiki/ModuleInstall#indices-settings) via the *Indices alias name* parameter. This will require manually editing this configuration scope.
 
-- on a technical way, by specifying a different value between staging and production the following environment variable `CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__INDICES_ALIAS`
+- on a technical way, by specifying a different value between staging and production the following [environment variable](http://devdocs.magento.com/guides/v2.0/cloud/project/project-webint-basic.html#env) (not a "Project variable" but an "Environment variable")
+
+`env:CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__INDICES_ALIAS`
+
+__Please note the "env:" pattern before the variable name as stated in the Magento documentation__
 
 **Please ensure you are using a different alias name between your staging and production environment.**
 
