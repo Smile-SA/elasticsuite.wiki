@@ -93,7 +93,11 @@ This module will only contain two files :
 
 This means that you will have to ensure your Elasticsearch indexes have different names between the staging and the production environment.
 
-Hopefully, this can be easily achieved in the [module configuration](https://github.com/Smile-SA/elasticsuite/wiki/ModuleInstall#indices-settings) via the *Indices alias name* parameter.
+Hopefully, this can be easily achieved either : 
+
+- in the [module configuration](https://github.com/Smile-SA/elasticsuite/wiki/ModuleInstall#indices-settings) via the *Indices alias name* parameter. This will require manually editing this configuration scope.
+
+- on a technical way, by specifying a different value between staging and production the following environment variable `CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__INDICES_ALIAS`
 
 **Please ensure you are using a different alias name between your staging and production environment.**
 
