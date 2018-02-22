@@ -113,7 +113,7 @@ Hopefully, this can be easily achieved either :
 
 `env:CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__INDICES_ALIAS`
 
-__Please note the "env:" pattern before the variable name as stated in the Magento documentation__
+_Please note the "env:" pattern before the variable name as stated in the Magento documentation_
 
 **Please ensure you are using a different alias name between your staging and production environment.**
 
