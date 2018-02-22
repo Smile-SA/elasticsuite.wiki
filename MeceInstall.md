@@ -87,6 +87,18 @@ This module will only contain two files :
 </config>
 ```
 
+## Ensure proper configuration for ElasticSuite indexes alias
+
+:warning: According to [Magento official documentation](http://devdocs.magento.com/guides/v2.2/cloud/project/project-conf-files_services-elastic.html) the *staging and production platform are using a shared and single Elasticsearch instance*.
+
+This means that you will have to ensure your Elasticsearch indexes have different names between the staging and the production environment.
+
+Hopefully, this can be easily achieved in the [module configuration](https://github.com/Smile-SA/elasticsuite/wiki/ModuleInstall#indices-settings) via the *Indices alias name* parameter.
+
+**Please ensure you are using a different alias name between your staging and production environment.**
+
+E.g : 'myproject_stg' and 'myproject_prod' should fit your needs and keep you safe from index collisions.
+
 ## Deliver your environment
 
 If you did all the step before in a dedicated branch, the environment for this branch should work properly once it has been delivered and deployed into the Cloud.
