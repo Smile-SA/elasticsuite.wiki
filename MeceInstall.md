@@ -52,6 +52,14 @@ relationships:
 
 *Only the elasticsearch line is relevant*
 
+## Ensure Magento is using ElasticSuite
+
+To be sure that Magento will use ElasticSuite as Search Engine, you will have to enforce the engine by setting the ```SEARCH_CONFIGURATION``` variable.
+
+You can do this with the following command-line : 
+
+```magento-cloud project:variable:set --json SEARCH_CONFIGURATION '{"engine":"elasticsuite"}'```
+
 
 ## Ensure proper configuration for ElasticSuite host
 
