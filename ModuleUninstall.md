@@ -3,6 +3,15 @@
 Here are the SQL queries to run if you plan to uninstall ElasticSuite completely :
 
 ```
+DELETE FROM setup_module where module='Smile_ElasticsuiteCore';
+DELETE FROM setup_module where module='Smile_ElasticsuiteCatalog';
+DELETE FROM setup_module where module='Smile_ElasticsuiteCatalogRule';
+DELETE FROM setup_module where module='Smile_ElasticsuiteSwatches';
+DELETE FROM setup_module where module='Smile_ElasticsuiteCatalogOptimizer';
+DELETE FROM setup_module where module='Smile_ElasticsuiteThesaurus';
+DELETE FROM setup_module where module='Smile_ElasticsuiteTracker';
+DELETE FROM setup_module where module='Smile_ElasticsuiteVirtualCategory';
+
 DELETE FROM eav_attribute where attribute_code='virtual_rule';
 DELETE FROM eav_attribute where attribute_code='is_virtual_category';
 DELETE FROM eav_attribute where attribute_code='virtual_category_root';
@@ -17,6 +26,8 @@ DROP TABLE smile_elasticsuite_thesaurus_reference_terms;
 DROP TABLE smile_elasticsuite_thesaurus_store;
 DROP TABLE smile_elasticsuite_thesaurus;
 DROP TABLE smile_virtualcategory_catalog_category_product_position;
+DROP TABLE smile_elasticsuitecatalog_search_query_product_position;
+DROP TABLE smile_elasticsuitecatalog_category_filterable_attribute;
 
 ALTER TABLE catalog_eav_attribute DROP COLUMN is_displayed_in_autocomplete;
 ALTER TABLE catalog_eav_attribute DROP COLUMN is_used_in_spellcheck;
