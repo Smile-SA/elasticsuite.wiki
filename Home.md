@@ -22,6 +22,7 @@
       * [Manual Sort in Category](ProductSorting#manual-product-sorting-in-categories)
       * [Manual Sort for Search Results](ProductSorting#manual-product-sorting-in-search-results)
   * [Misc](Misc)
+    * [GDPR compliance](GDPRCompliance)
     * [Uninstalling the module](ModuleUninstall)
   * [FAQ](FAQ)
 
