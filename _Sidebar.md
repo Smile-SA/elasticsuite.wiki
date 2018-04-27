@@ -21,6 +21,7 @@
       * [Manual Sort for Search Results](ProductSorting#manual-product-sorting-in-search-results)
   * [Misc](Misc)
     * [Uninstalling the module](ModuleUninstall)
+    * [GDPR compliance](GDPRCompliance)
   * [FAQ](FAQ)
 
 * Developer's Guide
