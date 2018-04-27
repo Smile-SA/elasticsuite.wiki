@@ -83,3 +83,29 @@ It allows any developers to :
 * Write its own JS detection script
 * Replace the default one by it in the layout 
 
+## Personal data management
+
+All data stored in the ElasticSuite behavioral indices are anonymous and not problematic regarding GDPR.
+
+For logged in customer, we are storing the list of their session ids and visitor ids in the MySQL database (elasticsuite_tracker_log_customer_link). Those information allows us to reconciliate behavioral data with an existing customer what is more problematic regarding GDPR since it make allow to identify.
+
+To be fully compliant with GDPR, ElasticSuite provides differente mechanisms that can be used to manage customer data :
+
+* An anonymization delay for customer personal data
+
+* The ability to anonymize all data related to a customer
+
+### Customer data anonymization delay
+
+This feature can be enabled in **Stores > Configuration > Smile ElasticSuite > Tracking > Tracking Anonymization**. The default anonymization delay is 365 days.
+
+When this feature is enabled, the link between customer and tracking data are removed after 365 days. Once this link is removed tracking data become anonymous again and can only be used for analytics purpose.
+
+### Ability to anonymize all data related to a customer
+
+GDPR grant customers the right to ask all their personal data to be deleted.
+You can do this by deleting the customer account.
+
+If you plan to implement GDPR in a more granular way, we provide a way to delete the link between the customer and its tracking data by using the `\Smile\ElasticsuiteTracker\Api\CustomerTrackingServiceInterface::anonymizeCustomerData($customerId)` method.
+
+This way, data kept in the indices are anonymous and not considered as personnal anymore.
