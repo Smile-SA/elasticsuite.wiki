@@ -1,6 +1,6 @@
 Replacing the previous 1995 EU Data Protection Directive, GDPR was developed in recognition of the increasing need to protect the rights and personal data of each individual EU resident.
 
-:warning This guide is applicable to all ElasticSuite version from 2.5.9. If you are using an older version and can't upgrade, you need to disable the user tracking to stay GDPR compliant (**Stores > Configuration > Smile ElasticSuite > Tracking > Global Configuration > Enabled**).
+⚠️ This guide is applicable to all ElasticSuite version from 2.5.9. If you are using an older version and can't upgrade, you need to disable the user tracking to stay GDPR compliant (**Stores > Configuration > Smile ElasticSuite > Tracking > Global Configuration > Enabled**).
 
 ## How is ElasticSuite affected by GDPR
 
