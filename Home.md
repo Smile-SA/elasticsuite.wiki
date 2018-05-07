@@ -54,6 +54,17 @@
   * [Extending the module](Extending)
 
 ## Releases
+  * [ElasticSuite 2.5.9](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.9)
+  * [ElasticSuite 2.5.8](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.8)
+  * [ElasticSuite 2.5.7](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.7)
+  * [ElasticSuite 2.5.6](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.6)
+  * [ElasticSuite 2.5.5](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.5)
+  * [ElasticSuite 2.5.4](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.4)
+  * [ElasticSuite 2.5.3](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.3)
+  * [ElasticSuite 2.5.2](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.2)
+  * [ElasticSuite 2.5.1](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.1)
+  * [ElasticSuite 2.5.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.0)
+  * [ElasticSuite 2.4.6](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.6)
   * [ElasticSuite 2.4.5](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.5)
   * [ElasticSuite 2.4.4](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.4)
   * [ElasticSuite 2.4.3](https://github.com/Smile-SA/elasticsuite/releases/tag/2.4.3)
