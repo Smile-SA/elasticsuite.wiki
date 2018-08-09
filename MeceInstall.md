@@ -69,7 +69,7 @@ Since the ElasticSearch server is basically named **elasticsearch.internal** on 
 
 You can achieve this by specifying the following environment variable **to all environment** by using [Project variables](http://devdocs.magento.com/guides/v2.0/cloud/project/project-webint-basic.html#project-conf-env-var): 
 
-`CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__ES_HOSTS=elasticsearch.internal`
+`CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__SERVERS=elasticsearch.internal`
 
 ### Deprecated solution : by using a module embedding the configuration. 
 
