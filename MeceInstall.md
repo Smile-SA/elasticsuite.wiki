@@ -67,9 +67,13 @@ You can do this with the following command-line :
 
 Since the ElasticSearch server is basically named **elasticsearch.internal** on MECE, you will have to handle this specific configuration.
 
-You can achieve this by specifying the following environment variable **to all environment** by using [Project variables](http://devdocs.magento.com/guides/v2.0/cloud/project/project-webint-basic.html#project-conf-env-var): 
+You can achieve this by specifying the following environment variable **to all environment** by adding it to your .magento.app.yaml file like this : 
 
-`CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__SERVERS=elasticsearch.internal`
+```yaml
+variables:
+  env:
+    CONFIG__DEFAULT__SMILE_ELASTICSUITE_CORE_BASE_SETTINGS__ES_CLIENT__SERVERS: 'elasticsearch.internal'
+```
 
 ### Deprecated solution : by using a module embedding the configuration. 
 
