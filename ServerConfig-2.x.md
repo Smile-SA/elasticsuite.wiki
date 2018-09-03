@@ -1,6 +1,19 @@
 # ElasticSearch 2.x server configuration
 
-⚠️ ElasticSearch 5.x by ElasticSuite is not supported yet. We are working on it but in order to maintains Enterprise Edition compatibility we need to works with Magento on this one.
+## Deprecation warning.
+
+⚠️ ElasticSearch 2.x was deprecated in ElasticSuite 2.5 and is not supported anymore since ElasticSuite > 2.6
+
+ElasticSearch 2.x reached EOL on february 2018.
+
+**Which version of ElasticsSearch should I use ?**
+
+ElasticSuite Version                                | Supported Elasticsearch version
+----------------------------------------------------|------------------------------------------------------------------------
+ElasticSuite 2.6                                    | Elasticsearch **6.x** (recommended) & 5.x
+ElasticSuite 2.5                                    | Elasticsearch **5.x** (recommended) & 2.x
+ElasticSuite 2.0, 2.1, 2.2, 2.3, 2.4                | Elasticsearch **2.x**
+
 
 ## Installing Prerequisites.
 
