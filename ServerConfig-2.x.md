@@ -6,7 +6,7 @@
 
 ElasticSearch 2.x reached EOL on february 2018.
 
-**Which version of ElasticsSearch should I use ?**
+**Which version of ElasticSearch should I use ?**
 
 ElasticSuite Version                                | Supported Elasticsearch version
 ----------------------------------------------------|------------------------------------------------------------------------
