@@ -10,14 +10,15 @@
 ## Requirements
 
 * ElasticSearch 5.x / 6.x with :
-  * Enabled scripting
-  * ICU and Phonetic plugin installed
+  * ICU (analysis-icu) and Phonetic (analysis-phonetic) plugin installed
 
 * Depending the version of ElasticSuite :
 
-ElasticSuite Version | Magento required version
----|--
-ElasticSuite **2.5.x**|Magento 2.2.x
+Magento Version                                     | ElasticSuite Latest Version
+----------------------------------------------------|------------------------------------------------------------------------
+Magento **2.2.x** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.6.x** latest release : ```composer require smile/elasticsuite ~2.6.0```
+Magento **2.3.x** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.7.x** latest release : ```composer require smile/elasticsuite ^2.7.0```
+
 
 In order to get a properly set up ElasticSearch server you should read the following page of the wiki [[ElasticSearch server configuration|ServerConfig-5.x]]
 
