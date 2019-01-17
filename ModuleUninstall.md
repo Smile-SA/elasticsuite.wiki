@@ -18,6 +18,7 @@ DELETE FROM eav_attribute where attribute_code='virtual_category_root';
 DELETE FROM smile_elasticsuite_optimizer;
 DELETE FROM smile_elasticsuite_optimizer_search_container;
 
+DROP TABLE smile_elasticsuite_optimizer_limitation;
 DROP TABLE smile_elasticsuite_optimizer_search_container;
 DROP TABLE smile_elasticsuite_optimizer;
 DROP TABLE smile_elasticsuite_relevance_config_data;
