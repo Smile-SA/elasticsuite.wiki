@@ -4,7 +4,7 @@
 
 Each product attribute can be configured to be used in Search and/or Catalog Layered Navigation.
 
-On the attribute edition page in Magento back-office (**Store > Attributes > Product**), following parameters can be modified on the **Storefront Properties** tab :
+On the attribute edition page in Magento back-office (**Stores > Attributes > Product**), following parameters can be modified on the **Storefront Properties** tab :
 
 ![Attribute configuration](static/attribute-config.png)
 
