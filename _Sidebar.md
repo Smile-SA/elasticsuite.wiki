@@ -54,7 +54,7 @@
   * [Searching by SKU (Details)](SearchingBySkuDetailled)
 
 * Releases
-  * Magento **2.3.x** Opensource (CE) / Commerce (EE)
+  * Magento **2.3.x**
     * [**ElasticSuite 2.8.4**](https://github.com/Smile-SA/elasticsuite/releases/tag/2.8.4)
     * [ElasticSuite 2.8.3](https://github.com/Smile-SA/elasticsuite/releases/tag/2.8.3)
     * [ElasticSuite 2.8.2](https://github.com/Smile-SA/elasticsuite/releases/tag/2.8.2)
@@ -68,7 +68,7 @@
     * [ElasticSuite 2.7.2](https://github.com/Smile-SA/elasticsuite/releases/tag/2.7.2)
     * [ElasticSuite 2.7.1](https://github.com/Smile-SA/elasticsuite/releases/tag/2.7.1)
     * [ElasticSuite 2.7.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.7.0)
-  * Magento **2.2.x** Opensource (CE) / Commerce (EE)
+  * Magento **2.2.x**
     * [**ElasticSuite 2.6.10**](https://github.com/Smile-SA/elasticsuite/releases/tag/2.6.10)
     * [ElasticSuite 2.6.9](https://github.com/Smile-SA/elasticsuite/releases/tag/2.6.9)
     * [ElasticSuite 2.6.8](https://github.com/Smile-SA/elasticsuite/releases/tag/2.6.8)
@@ -80,7 +80,7 @@
     * [ElasticSuite 2.6.2](https://github.com/Smile-SA/elasticsuite/releases/tag/2.6.2)
     * [ElasticSuite 2.6.1](https://github.com/Smile-SA/elasticsuite/releases/tag/2.6.1)
     * [ElasticSuite 2.6.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.6.0)
-  * Magento **2.1.x** Opensource (CE) / Commerce (EE)
+  * Magento **2.1.x**
     * [ElasticSuite 2.5.15](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.15)
     * [ElasticSuite 2.5.14](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.14)
     * [ElasticSuite 2.5.13](https://github.com/Smile-SA/elasticsuite/releases/tag/2.5.13)
@@ -115,7 +115,7 @@
     * [ElasticSuite 2.3.2](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.2)
     * [ElasticSuite 2.3.1](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.1)
     * [ElasticSuite 2.3.0](https://github.com/Smile-SA/elasticsuite/releases/tag/2.3.0)
-  * Magento **2.0.x** Opensource (CE) / Commerce (EE)
+  * Magento **2.0.x**
     * [ElasticSuite 2.2.6](https://github.com/Smile-SA/elasticsuite/releases/tag/2.2.6)
     * [ElasticSuite 2.2.5](https://github.com/Smile-SA/elasticsuite/releases/tag/2.2.5)
     * [ElasticSuite 2.2.4](https://github.com/Smile-SA/elasticsuite/releases/tag/2.2.4)
