@@ -45,6 +45,16 @@ Parameter                    | Default value  | Description
 -----------------------------|----------------|------------
 Boost value (%)              |           none | The boost value to apply to products matched by this optimizer. Must be between -99 and 10 000.
 
+#### Configuration fieldset (for "Based on attribute value" optimizer)
+
+![Configuration Fieldset](static/searchoptimizers_configuration.png)
+<br/>
+
+Parameter                    | Default value  | Description
+-----------------------------|----------------|------------
+Attribute            |           none | The attribute that will be used to compute the boost. Has to be a **decimal** or **integer** attribute.
+Scale function       |    Logarithmic | **Logarithmic** : add 1 to the attribute value and apply a [common logarithm](https://en.wikipedia.org/wiki/Common_logarithm) <br/> **Square root** : Take the [square root](https://en.wikipedia.org/wiki/Square_root) of the field value <br/> **Linear** : use the raw attribute value.
+Scale factor         |           none | Optional factor to multiply the field value with
 
 #### Apply to products fieldset
 
