@@ -26,7 +26,7 @@ Parameter                    | Default value  | Description
 -----------------------------|----------------|------------
 Enable optimizer             |            Yes | If the optimizer should be enable or not.
 Store View                   |              1 | The store view for this optimizer.
-Model                        |              1 | The model to use for scoring. Actually only **Constant** model can be chosen. Additional models will come in future versions.
+Model                        |              1 | The model to use for scoring : <br/> - **Constant** : to apply a constant score. <br/> - **Based on attribute value** : to apply a boost that will be proportional to an attribute value.
 Optimizer Name               |              1 | The name of the optimizer.
 Active From                  |              1 | Start date of the optimizer. Use it for temporary events.
 Active To                    |              1 | End date of the optimizer.
