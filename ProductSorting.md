@@ -47,7 +47,7 @@ Boost value (%)              |           none | The boost value to apply to prod
 
 #### Configuration fieldset (for "Based on attribute value" optimizer)
 
-![Configuration Fieldset](static/searchoptimizers_configuration.png)
+![Configuration Fieldset](static/searchoptimizers_configuration_av.png)
 <br/>
 
 Parameter                    | Default value  | Description
