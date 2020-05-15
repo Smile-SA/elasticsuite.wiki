@@ -209,22 +209,25 @@ You can read more about mappings in the [Elasticsearch documentation](https://ww
 
 Each index can have several **data sources**. These objects are meant to retrieve data (from MySQL, or even elsewhere if needed) and aggregate them into documents that will be sent to Elasticsearch.
 
-Let's get back to our ```elasticsuite_indices.xml``` and see what do we have for the product index :
+Let's go to the ```di.xml``` file of the Smile_ElasticsuiteCatalog module and see what do we have for the product index :
 
 ```xml
-    <index identifier="catalog_product" defaultSearchType="product">
-        <type name="product" idFieldName="entity_id">
-            <datasources>
-                <datasource name="prices">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\PriceData</datasource>
-                <datasource name="categories">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\CategoryData</datasource>
-                <datasource name="attributes">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\AttributeData</datasource>
-                <datasource name="stock">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\InventoryData</datasource>
-            </datasources>
+        <!-- Datasources resolver -->
+    <type name="Smile\ElasticsuiteCore\Index\DataSourceResolver">
+        <arguments>
+            <argument name="datasources" xsi:type="array">
+                <item name="catalog_product" xsi:type="array">
+                    <item name="prices" xsi:type="object">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\PriceData</item>
+                    <item name="categories" xsi:type="object">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\CategoryData</item>
+                    <item name="attributes" xsi:type="object">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\AttributeData</item>
+                    <item name="stock" xsi:type="object">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\InventoryData</item>
+                    <item name="searchPositions" xsi:type="object">Smile\ElasticsuiteCatalog\Model\Product\Indexer\Fulltext\Datasource\SearchPositionData</item>
+                </item>
 ```
 
-We have 4 datasources, retrieving different kind of data. Being able to have several allows us to write tiny data sources that are easy to maintain and do only a precise job.
+We have 5 datasources, retrieving different kind of data. Being able to have several allows us to write tiny data sources that are easy to maintain and do only a precise job.
 
-This is also really easy for anybody to add a custom data source by defining it into a new ```elasticsuite_indices.xml``` in his module.
+This is also really easy for anybody to add a custom data source by defining it into a new ```di.xml``` in his module.
 
 Each DataSource is basically a simple Model implementing ```Smile\ElasticsuiteCore\Api\Index\DatasourceInterface``` which has only one method : ```addData($storeId, array $indexData)```
 
