@@ -2,7 +2,7 @@
 
 ## User's Guide
   * [Getting Started](GettingStarted)
-    * [ElasticSearch server configuration](ServerConfig-6.x)
+    * [ElasticSearch server configuration](ServerConfig-7.x)
     * [Magento 2 Module Install](ModuleInstall)
     * [Magento Enterprise Cloud Edition Install](MeceInstall)
   * [Fulltext Search Engine](FulltextSearchEngine)
