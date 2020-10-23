@@ -179,11 +179,9 @@ sudo service elasticsearch restart
 
 ## Use ElasticSearch as a service.
 
-You can refer to the [official documentation](https://www.elastic.co/guide/en/elasticsearch/reference/6.6/starting-elasticsearch.html) to have your ElasticSearch instance running as a service, according to your distro.
-
-For instance if your distribution is using SysV init or systemd 
-* on a [APT based distro (Ubuntu, Debian)](https://www.elastic.co/guide/en/elasticsearch/reference/6.6/starting-elasticsearch.html#start-deb) 
-* or on a [YUM/DNF based distro](https://www.elastic.co/guide/en/elasticsearch/reference/6.6/starting-elasticsearch.html#start-rpm)
+You can refer to the [official documentation](https://www.elastic.co/guide/en/elasticsearch/reference/7.x/starting-elasticsearch.html) to have your ElasticSearch instance running as a service, according to your distro :
+* [Running Elasticsearch with SysV `init`](https://www.elastic.co/guide/en/elasticsearch/reference/7.x/starting-elasticsearch.html#start-es-deb-init) 
+* [Running Elasticsearch with `systemd`](https://www.elastic.co/guide/en/elasticsearch/reference/7.x/starting-elasticsearch.html#start-es-deb-systemd)
 
 
 ## Next Step
