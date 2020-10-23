@@ -66,9 +66,9 @@ Add the following in your `/etc/yum.repos.d/` directory
 in a file with a `.repo` suffix, for example `elasticsearch.repo`
 
 ```text
-[elasticsearch-6.x]
-name=Elasticsearch repository for 6.x packages
-baseurl=https://artifacts.elastic.co/packages/6.x/yum
+[elasticsearch-7.x]
+name=Elasticsearch repository for 7.x packages
+baseurl=https://artifacts.elastic.co/packages/7.x/yum
 gpgcheck=1
 gpgkey=https://artifacts.elastic.co/GPG-KEY-elasticsearch
 enabled=1
@@ -79,7 +79,7 @@ type=rpm-md
 And your repository is ready for use. You can install it with:
 
 ```bash
-sudo yum install elasticsearch 
+sudo yum install elasticsearch
 ```
 
 Or, for newer versions of Fedora and Redhat:
@@ -103,24 +103,23 @@ curl localhost:9200
 This should produce something like the following output :
 
 ```json
-  {
-    "name" : "uhh4jQc",
-    "cluster_name" : "elasticsearch",
-    "cluster_uuid" : "jX8k-OY0QeO27praAjmG7A",
-    "version" : {
-      "number" : "6.4.0",
-      "build_flavor" : "default",
-      "build_type" : "deb",
-      "build_hash" : "595516e",
-      "build_date" : "2018-08-17T23:18:47.308994Z",
-      "build_snapshot" : false,
-      "lucene_version" : "7.4.0",
-      "minimum_wire_compatibility_version" : "5.6.0",
-      "minimum_index_compatibility_version" : "5.0.0"
-    },
-    "tagline" : "You Know, for Search"
-  }
-
+{
+  "name" : "1804bionic",
+  "cluster_name" : "elasticsearch",
+  "cluster_uuid" : "IsoLGoTcS8SLs-rc2xu0Ng",
+  "version" : {
+    "number" : "7.9.3",
+    "build_flavor" : "default",
+    "build_type" : "deb",
+    "build_hash" : "c4138e51121ef06a6404866cddc601906fe5c868",
+    "build_date" : "2020-10-16T10:36:16.141335Z",
+    "build_snapshot" : false,
+    "lucene_version" : "8.6.2",
+    "minimum_wire_compatibility_version" : "6.8.0",
+    "minimum_index_compatibility_version" : "6.0.0-beta1"
+  },
+  "tagline" : "You Know, for Search"
+}
 ```
 
 ## Installing required plugins.
