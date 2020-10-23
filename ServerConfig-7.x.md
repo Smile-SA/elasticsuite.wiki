@@ -88,6 +88,8 @@ Or, for newer versions of Fedora and Redhat:
 sudo dnf install elasticsearch 
 ```
 
+* **Starting the server**
+
 Now you can try to start the ElasticSearch instance (depending on your distro, the install script may have not started it) :
 
 ```bash
