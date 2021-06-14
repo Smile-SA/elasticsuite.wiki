@@ -15,10 +15,15 @@
 
 * Depending the version of ElasticSuite :
 
-Magento Version                                     | ElasticSuite Latest Version
-----------------------------------------------------|------------------------------------------------------------------------
-Magento **2.2.x** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.6.x** latest release : ```composer require smile/elasticsuite ~2.6.0```
-Magento **2.3.x** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.7.x** latest release : ```composer require smile/elasticsuite ^2.7.0```
+Magento Version                                     | ElasticSuite Latest Version                                            | Supported Elasticsearch Version 
+----------------------------------------------------|------------------------------------------------------------------------|---------------------------------
+Magento **2.0.x** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.1.x** : ```composer require smile/elasticsuite ~2.1.0``` | 2.x 
+Magento **2.1.x** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.3.x** : ```composer require smile/elasticsuite ~2.3.0``` | 2.x & 5.x
+Magento **2.2.x** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.6.x** : ```composer require smile/elasticsuite ~2.6.0``` | 5.x & 6.x 
+Magento **<2.3.5** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.8.x** : ```composer require smile/elasticsuite ~2.8.0``` | 5.x & 6.x 
+Magento **>=2.3.5** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.9.x** : ```composer require smile/elasticsuite ~2.9.0``` | 6.x & 7.x 
+Magento **2.4.0** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.10.1** : ```composer require smile/elasticsuite 2.10.1``` | 6.x & 7.x 
+Magento **>=2.4.1** Opensource (CE) / Commerce (EE)   |ElasticSuite **2.10.x** : ```composer require smile/elasticsuite ~2.10.0``` | 6.x & 7.x
 
 
 In order to get a properly set up ElasticSearch server you should read the following page of the wiki [[ElasticSearch server configuration|ServerConfig-5.x]]
