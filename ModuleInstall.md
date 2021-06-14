@@ -3,6 +3,7 @@
 * ⚠️ This documentation is suitable for **ElasticSuite >= 2.5.0.** If using an older version please refer to [this documentation](ModuleInstallOld).
 
 * ⚠️ ElasticSearch supported version :
+    * ElasticSearch 7.x is supported.
     * ElasticSearch 6.x is supported.
     * ElasticSearch 5.x is supported.
     * ElasticSearch 2.x support is deprecated and have been removed since ElasticSuite 2.6.0.
@@ -65,11 +66,11 @@ Following configuration are available :
 
 Config path | Description
 ------------|----------------
-smile/smile_elasticsuite_core_base_settings/servers | This a comma-separated list of servers in the [host]:[port] format
-smile/smile_elasticsuite_core_base_settings/enable_https_mode | Enable this parameter if you want to access to your Elasticsearch server through https.
-smile/smile_elasticsuite_core_base_settings/enable_http_auth | Enable this one if your Elasticsearch server uses basic HTTP authentication
-smile/smile_elasticsuite_core_base_settings/http_auth_user | If you are using HTTP authentication, set your user auth
-smile/smile_elasticsuite_core_base_settings/http_auth_pwd | If you are using HTTP authentication, set your user password
+smile_elasticsuite_core_base_settings/servers | This a comma-separated list of servers in the [host]:[port] format
+smile_elasticsuite_core_base_settings/enable_https_mode | Enable this parameter if you want to access to your Elasticsearch server through https.
+smile_elasticsuite_core_base_settings/enable_http_auth | Enable this one if your Elasticsearch server uses basic HTTP authentication
+smile_elasticsuite_core_base_settings/http_auth_user | If you are using HTTP authentication, set your user auth
+smile_elasticsuite_core_base_settings/http_auth_pwd | If you are using HTTP authentication, set your user password
 
 Then upgrade your Magento setup using :
 ```
