@@ -10,7 +10,7 @@
 
 ## Requirements
 
-* ElasticSearch 5.x / 6.x with :
+* ElasticSearch 5.x / 6.x / 7.x with :
   * ICU (analysis-icu) and Phonetic (analysis-phonetic) plugin installed
 
 * Depending the version of ElasticSuite :
