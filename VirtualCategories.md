@@ -6,7 +6,7 @@ A Virtual Category will display all products matching the rule you have defined.
 
 ## Configure a virtual category.
 
-On a category edit page, you can access the **Merchandising** tab. Please not this tab only appear on existing categories. You will not see the Merchandising tab when creating a category.
+On a category edit page, you can access the **Merchandising** tab. Please note this tab only appear on existing categories. You will not see the Merchandising tab when creating a category.
 
 Then you have some options to configure :
 
