@@ -91,7 +91,7 @@ ElasticSuite allows you to sort the products of a category via a **drag-and-drop
 ### How to.
 
 On a category edit page, you can access the **Merchandising** tab.
-Please not this tab only appear on existing categories. You will not see the Merchandising tab when creating a category.
+Please note this tab only appear on existing categories. You will not see the Merchandising tab when creating a category.
 
 You will see the **Preview and sorting** fieldset. This fieldset appears also on "standard" categories but also on the **Virtual categories**
 
