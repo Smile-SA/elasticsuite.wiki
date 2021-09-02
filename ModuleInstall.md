@@ -38,6 +38,65 @@ composer require smile/elasticsuite
 
 ### Magento is not installed yet :
 
+#### ElasticSuite >= 2.10.6
+
+##### Single entry point Elasticsearch cluster
+
+Starting from 2.10.6 version we support using the legacy Magento parameters for Elasticsearch when installing the application.
+
+|Name|Value|Required?|
+|--- |--- |--- |
+`--search-engine` | Set this to `elasticsuite` | Yes
+`--elasticsearch-host` | The host name or IP address where Elasticsearch is running. The default is `localhost`. | Yes
+`--elasticsearch-port` | The port for incoming HTTP requests. The default is `9200`. | Yes
+`--elasticsearch-index-prefix` | A prefix that identifies the Elasticsearch index. The default is `magento2`. | No
+`--elasticsearch-timeout` | The number of seconds before the system times out. The default is `15`. | No
+`--elasticsearch-enable-auth` | Enables authentication on the Elasticsearch server. The default is `false`. | No
+`--elasticsearch-username` | The user ID to authenticate Elasticsearch | No, unless authentication is enabled
+`--elasticsearch-password` | The password to authenticate Elasticsearch | No, unless authentication is enabled
+
+This will you get all set as Elasticsuite will fetch his configuration from the legacy Magento parameter.
+
+You can have an example of how we install in our [Github Actions](https://github.com/Smile-SA/elasticsuite/blob/2.10.x/.github/workflows/20-integration.yml#L205)
+
+The command should be something like this : 
+
+```
+bin/magento setup:install --base-url=https://magento2.test \
+--db-host=database --db-name=magento2 --db-user=magento2 --db-password=magento2 \
+--admin-firstname=Magento --admin-lastname=User --admin-email=user@example.com \
+--admin-user=admin --admin-password=admin123 --language=en_US \
+--currency=USD --timezone=America/Chicago \
+--search-engine=elasticsuite 
+--elasticsearch-host=elasticsearch \
+--elasticsearch-port=9200 \
+--cleanup-database
+```
+
+##### Multiple entry point Elasticsearch cluster
+
+If you have a multi-node Elasticsearch cluster, it's a good practice to give all the client nodes FQDN to the Elasticsearch connector, as it will be able to benefit of round-robin when querying the server.
+
+Magento legacy parameters does not allow this, in this case, you can use the Elasticsuite specific parameter `--es-hosts` to take care of it, **in addition to the other parameters**.
+
+Like this : 
+
+```
+bin/magento setup:install --base-url=https://magento2.test \
+--db-host=database --db-name=magento2 --db-user=magento2 --db-password=magento2 \
+--admin-firstname=Magento --admin-lastname=User --admin-email=user@example.com \
+--admin-user=admin --admin-password=admin123 --language=en_US \
+--currency=USD --timezone=America/Chicago \
+--search-engine=elasticsuite 
+--elasticsearch-host=elasticsearch \
+--elasticsearch-port=9200 \
+--es-hosts="node1.fqdn:9200,node2.fqdn:9200,node3.fqdn:9200" \
+--cleanup-database
+```
+
+
+#### ElasticSuite < 2.10.6
+
 You can configure ElasticSuite during Magento initial setup by using the following parameters in the `setup:install` command :
 
 Param | Description | Example value
@@ -50,6 +109,22 @@ Param | Description | Example value
 Example :
 
 ```bin/magento setup:install <your params> --es-hosts="elasticsearch:9200" --es-user="username" --es-pass="changeme"```
+
+:warning: When installing with Magento >= 2.4 you still have to provide legacy Elasticsearch parameters that are duplicating ElasticSuite parameters, like this : 
+
+```
+bin/magento setup:install --base-url=https://magento2.test \
+--db-host=database --db-name=magento2 --db-user=magento2 --db-password=magento2 \
+--admin-firstname=Magento --admin-lastname=User --admin-email=user@example.com \
+--admin-user=admin --admin-password=admin123 --language=en_US \
+--currency=USD --timezone=America/Chicago \
+--search-engine=elasticsearch7 
+--elasticsearch-host=elasticsearch \
+--elasticsearch-port=9200 \
+--es-hosts="elasticsearch:9200" \
+--cleanup-database
+```
+
 
 ### Magento is already installed :
 
