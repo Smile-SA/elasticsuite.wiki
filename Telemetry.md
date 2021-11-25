@@ -6,6 +6,10 @@ That means, starting from this version, we’ll include a completely optional te
 
 On the first launch after the upgrade, you’ll see a lightbox offering you the opportunity to support this effort or not. Deactivation of the telemetry service will have no impact on the quality of the module, which will continue to serve you as always.
 
+
+
+## Telemetry data
+
 We want to be completely transparent about what we plan to collect and how, so here is a list of collected informations : 
 
 | Name                                                   | Details                                              | Examples                                                                                      |
