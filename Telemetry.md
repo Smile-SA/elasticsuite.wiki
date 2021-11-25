@@ -17,6 +17,11 @@ We want to be completely transparent about what we plan to collect and how, so h
 | locale                                                 | locale of the current store                          | fr\_FR                                                                                        |
 | session.uid                                            | User id (short-term cookie) of the current session   | 8e34df31-0a10-3e87-c28d-9d1ceffe8ce1                                                          |
 | session.vid                                            | Visitor id (long-term cookie) of the current session | d543ef89-6831-7326-6c36-c92288d7db5f                                                          |
+| customer.age | Customer Age                            | 33 _* (only applicable when logged-in)_                                                     |                                                                                               |
+| customer.gender | Customer Gender                      | male _* (only applicable when logged-in)_                                                     |                                                                                               |
+| customer.country | Customer Country                    | France _* (only applicable when logged-in)_                                                    |     
+| customer.state | Customer State                        | Gironde _* (only applicable when logged-in)_                                                    |                   
+| customer.zipcode | Customer Zip code                   | 33000 _* (only applicable when logged-in)_                                               |            
 | referrer.domain                                        | Referrer domain                                      | [elasticsuite.io](http://elasticsuite.io/)                                                    |
 | referrer.page                                          | Referrer page                                        | [https://elasticsuite.io/features](https://elasticsuite.io/features)                          |
 | url                                                    | Current url                                          | [https://myshop/red-shoes.html](https://myshop/red-shoes.html)                                |
@@ -52,7 +57,7 @@ We want to be completely transparent about what we plan to collect and how, so h
 | product.upsell.sku                                     |                                                      |                                                                                               |
 | product.crossell.enabled                               |                                                      |                                                                                               |
 | product.crossell.enabled                               |                                                      |                                                                                               |
-| **Order Success page **                                |
+| **Order Success page**                                |
 | order.subtotal                                         | Subtotal of the order                                | 10.0000                                                                                       |
 | order.discount\_total                                  | Amount of discount of the order                      | 10.0000                                                                                       |
 | order.shipping\_total                                  | Amount of shipping fees of the order                 | 10.0000                                                                                       |
@@ -68,7 +73,3 @@ We want to be completely transparent about what we plan to collect and how, so h
 | order.items.\*X\*.label                                | Name of the product                                  | Nike Red Shoes                                                                                |
 | order.items.\*X\*.salesrules                           | Sales rules applied on the ordered product           | 1,3                                                                                           |
 | order.items.\*X\*.category\_ids                        | Category Ids of the ordered product                  | 1,2,138,1256                                                                                  |
-| Customer data                                                |
-| Age                                                  |                                                      |                                                                                               |
-| Gender                                                    |                                                      |                                                                                               |
-| localisation                                           |                                                      |            
