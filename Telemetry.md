@@ -8,9 +8,11 @@ On the first launch after the upgrade, you’ll see a lightbox offering you the 
 
 ![Telemetry](static/telemetry_popin.png)
 
-## Disable Telemetry
+##Disable Telemetry
 
-Telemetry can be disabled with 3 clicks by going to **Stores > Configuration > Elasticsuite**
+Telemetry can be disabled with 3 clicks by going to **Stores > Configuration > Elasticsuite > Tracking > Telemetry** and setting the *Enable Telemetry* parameter to *No* : 
+
+![Disable Telemetry](static/disable-telemetry.png)
 
 ## Telemetry data
 
