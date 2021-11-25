@@ -6,7 +6,13 @@ That means, starting from this version, we’ll include a completely optional te
 
 On the first launch after the upgrade, you’ll see a lightbox offering you the opportunity to support this effort or not. Deactivation of the telemetry service will have no impact on the quality of the module, which will continue to serve you as always.
 
+![Telemetry](static/telemetry_popin.png)
 
+## Disable Telemetry
+
+Telemetry can be disabled with 3 clicks by going to **Stores > Configuration > Elasticsuite > Tracking > Telemetry** and setting the *Enable Telemetry* parameter to *No* : 
+
+![Disable Telemetry](static/disable-telemetry.png)
 
 ## Telemetry data
 
