@@ -20,6 +20,7 @@
       * [Search Optimizers](ProductSorting#using-the-search-optimizers)
       * [Manual Sort in Category](ProductSorting#manual-product-sorting-in-categories)
       * [Manual Sort for Search Results](ProductSorting#manual-product-sorting-in-search-results)
+  * [Telemetry](Telemetry)
   * [Misc](Misc)
     * [Uninstalling the module](ModuleUninstall)
     * [GDPR compliance](GDPRCompliance)
