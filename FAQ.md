@@ -1,5 +1,16 @@
 # Frequently Asked Questions
 
+## I'm using Fastly and I can't see anything on the **Elasticsuite > Search Usage** dashboard
+
+If the dashboard is nearly empty and all you can see is a message saying ``tracking_log_session index does not exist yet. Make sure everything is reindexed``, you might be affected by the following issue.
+
+The problem is the Fastly Image Optimization feature, as it detects h.png as an image and removes the parameters from the request.
+
+The solution is to add a custom Fastly VCL pass removing the faslty header :
+
+if (req.url ~ "^/elasticsuite/tracker/hit/image(/.*)?$") { set req.http.X-Fastly-Imageopto-Api = "none"; return (pass); }
+
+
 ## I have a PHP Fatal error on catalog/search page ?
 
 If you encounters the following error :
