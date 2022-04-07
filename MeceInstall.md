@@ -52,6 +52,15 @@ relationships:
 
 *Only the elasticsearch line is relevant*
 
+## Ensure proper Elasticsearch configuration is set
+
+You have to ensure that the following features of Elasticsearch are enabled. You can ask the Magento Cloud team to do that : 
+
+```
+script.allowed_types: inline
+script.allowed_contexts: search,update,aggs
+```
+
 ## Ensure Magento is using ElasticSuite
 
 To be sure that Magento will use ElasticSuite as Search Engine, you will have to enforce the engine by setting the ```SEARCH_CONFIGURATION``` variable.
