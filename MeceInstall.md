@@ -52,9 +52,9 @@ relationships:
 
 *Only the elasticsearch line is relevant*
 
-## Ensure proper Elasticsearch configuration is set
+## Ensure proper Elasticsearch configuration is set for inline scripts
 
-You have to ensure that the following features of Elasticsearch are enabled. You can ask the Magento Cloud team to do that : 
+You have to ensure that the inline script feature of Elasticsearch is enabled. You can ask the Magento Cloud team to add the following lines in the Elasticsearch configuration : 
 
 ```
 script.allowed_types: inline
