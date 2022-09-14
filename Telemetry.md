@@ -1,6 +1,6 @@
 # Telemetry
 
-Since releases [2.8.16](https://github.com/Smile-SA/elasticsuite/releases/2.8.16) [2.8.16](https://github.com/Smile-SA/elasticsuite/releases/2.9.10) and [2.10.9](https://github.com/Smile-SA/elasticsuite/releases/2.10.9) Elasticsuite is embedding a telemetry tracking mechanism.
+Since releases [2.8.16](https://github.com/Smile-SA/elasticsuite/releases/2.8.16) [2.9.10](https://github.com/Smile-SA/elasticsuite/releases/2.9.10) and [2.10.9](https://github.com/Smile-SA/elasticsuite/releases/2.10.9) Elasticsuite is embedding a telemetry tracking mechanism.
 
 That means, starting from this version, we’ll include a completely optional telemetry mechanism to understand how you are using this extension and where to focus our effort in improvement. 
 
