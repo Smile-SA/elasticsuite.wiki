@@ -190,6 +190,43 @@ Indices name pattern         | {{YYYYMMdd}}_{{HHmmss}} | The horodated pattern u
 Number of shards per index   |                       1 | The number of shards per index. A shard is a single Lucene instance and they are distributed by ElasticSearch amongst all nodes in the cluster. <br/><br/> You can see the Shard definition on the [ElasticSearch glossary](https://www.elastic.co/guide/en/elasticsearch/reference/current/glossary.html#glossary-shard) for more informations.
 Number of replicas per index |                       0 | The number of replicas shards per index. Main purposes of replica shards is for failover : if the node holding a primary shard dies, a replica is promoted to the role of primary. <br/><br/> You can read more about Replica Shards on the [ElasticSearch documentation](https://www.elastic.co/guide/en/elasticsearch/guide/current/replica-shards.html).
 
+## How much shards and replicas do I need ?
+
+### Number of shards
+
+First, the number of shards : you can read the [Elasticsearch documentation about sizing](https://www.elastic.co/guide/en/elasticsearch/reference/current/size-your-shards.html).
+
+The phrase that is important to keep in mind is : *Searching fifty 1GB shards will take substantially more resources than searching a single 50GB shard containing the same data.*.
+
+So it's highly likely that you need only **1 shard**, except if you have a very big catalog. You should begin with **1 shard**.
+
+And then, check the size of your indices after a first fulltext reindex. You can check indices sizes through the **Elasticsuite > Indices** menu.
+
+If your index is more than several Gigabytes, you could begin considering to split this into two shards.
+
+What you must also have in mind is the fact that, for each Elasticsearch node, the allowed heap should cover your shard size.
+
+**The number of shards is not linked to your number of Elasticsearch nodes :** if you have 1 shard and several nodes, you'll have this shard replicated on other nodes by the replication mechanism. Replicas are used for reading, so this will allow each node to be used for searching.
+
+### Number of replicas
+
+The number of replicas should be, in most cases, equivalent to "number of 'data' nodes -1".
+
+For the vast majority of Elasticsearch cluster architectures, you have 3 nodes that have the 'data' role, meaning you'll want to use 2 replicas.
+
+If you are building a more complex cluster, with "client only" roles for some nodes, you'll just want to consider the number of "data" nodes for calculating your number of replicas.
+
+### Summary : 
+
+- except if your index is very big : go for **1 shard**
+- number of replicas should be : **your number of nodes -1**
+
+So, in most cases, in production you have 3 Elasticsearch nodes, go for : 
+
+- 1 shard
+- 2 replicas
+ 
+
 ## Configure ElasticSuite as Magento Search Engine :
 
 You can configure Magento to use Smile ElasticSuite as search engine via *Stores > Configuration > Catalog > Catalog Search*
