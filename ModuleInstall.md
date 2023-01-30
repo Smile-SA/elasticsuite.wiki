@@ -140,6 +140,7 @@ bin/magento config:set -le smile_elasticsuite_core_base_settings/es_client/enabl
 bin/magento config:set -le smile_elasticsuite_core_base_settings/es_client/enable_http_auth 0
 bin/magento config:set -le smile_elasticsuite_core_base_settings/es_client/http_auth_user ""
 bin/magento config:set -le smile_elasticsuite_core_base_settings/es_client/http_auth_pwd ""
+bin/magento config:set -le catalog/search/engine elasticsuite
 bin/magento app:config:import
 ```
 Following configuration are available :
