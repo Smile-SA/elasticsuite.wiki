@@ -6,7 +6,7 @@ If the dashboard is nearly empty and all you can see is a message saying ``track
 
 The problem is the Fastly Image Optimization feature, as it detects h.png as an image and removes the parameters from the request.
 
-The solution is to add a custom Fastly VCL pass removing the faslty header :
+The solution is to add a custom Fastly VCL in the "vcl_recv" removing the faslty header :
 
 if (req.url ~ "^/elasticsuite/tracker/hit/image(/.*)?$") { set req.http.X-Fastly-Imageopto-Api = "none"; return (pass); }
 
