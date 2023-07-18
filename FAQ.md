@@ -8,7 +8,20 @@ The problem is the Fastly Image Optimization feature, as it detects h.png as an 
 
 The solution is to add a custom Fastly VCL in the "vcl_recv" removing the faslty header :
 
-if (req.url ~ "^/elasticsuite/tracker/hit/image(/.*)?$") { set req.http.X-Fastly-Imageopto-Api = "none"; return (pass); }
+if (req.url ~ "/elasticsuite/tracker/hit/image(/.*)?$") { set req.http.X-Fastly-Imageopto-Api = "none"; return (pass); }
+
+Please also check the next point that can occur in Magento cloud.
+
+## I'm on Magento Cloud and can't see anything on the **Elasticsuite > Search Usage** dashboard
+
+First, check the above point on Fastly.
+
+If after this, you're still having the "tracking_log_session index does not exist yet", you should ask the Adobe Cloud team to add the following lines in the `/etc/opensearch/opensearch.yml` file : 
+
+```
+script.allowed_types: inline 
+script.allowed_contexts: search,update,aggs
+```
 
 
 ## I have a PHP Fatal error on catalog/search page ?
