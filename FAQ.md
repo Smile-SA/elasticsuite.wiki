@@ -12,7 +12,7 @@ if (req.url ~ "/elasticsuite/tracker/hit/image(/.*)?$") { set req.http.X-Fastly-
 
 Please also check the next point that can occur in Magento cloud.
 
-## I'm on Magento Cloud and can't see anything on the **Elasticsuite > Search Usage** dashboard
+## I'm on Magento Cloud and can't see anything on the **Elasticsuite > Search Usage** dashboard
 
 First, check the above point on Fastly.
 
