@@ -9,6 +9,7 @@ DELETE FROM setup_module where module='Smile_ElasticsuiteAnalytics';
 DELETE FROM setup_module where module='Smile_ElasticsuiteCatalog';
 DELETE FROM eav_attribute where attribute_code='use_name_in_product_search';
 DELETE FROM eav_attribute where attribute_code='is_displayed_in_autocomplete';
+DELETE FROM eav_attribute where attribute_code='sort_direction';
 ALTER TABLE catalog_eav_attribute DROP COLUMN is_displayed_in_autocomplete;
 ALTER TABLE catalog_eav_attribute DROP COLUMN is_used_in_spellcheck;
 ALTER TABLE catalog_eav_attribute DROP COLUMN facet_min_coverage_rate;
