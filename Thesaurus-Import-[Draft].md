@@ -1,0 +1,1 @@
+This article explains how the import was designed by the ElasticSuite team, how it actually works internally, and how to use it correctly.
