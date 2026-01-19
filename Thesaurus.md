@@ -4,4 +4,5 @@ In this chapter you will find how to manage the Thesaurus and how to configure t
 
 * [Thesaurus Administration](ThesaurusAdministration)
 * [Thesaurus Configuration](ThesaurusConfiguration)
+* [Thesaurus Import](Thesaurus-Import)
 
