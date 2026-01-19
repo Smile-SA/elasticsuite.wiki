@@ -9,6 +9,7 @@
     * [Thesaurus](Thesaurus)
       * [Administration](ThesaurusAdministration)
       * [Configuration](ThesaurusConfiguration)
+      * [Import](Thesaurus-Import)
     * [Autocomplete](Autocomplete)
       * [Configuration](AutocompleteConfiguration)
       * [Extension](AutocompleteExtension)
